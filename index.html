@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -22,10 +22,10 @@
   <!-- Favicon -->
   <link rel="icon" type="image/png" href="assets/img/avatar.png">
 
-  <!-- Google Fonts: Plus Jakarta Sans, Inter, JetBrains Mono -->
+  <!-- Google Fonts: Instrument Serif, Inter, JetBrains Mono -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
 
   <!-- Font Awesome 6 Icons -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
@@ -36,93 +36,141 @@
 </head>
 <body>
 
-  <!-- Subtle Ambient Glow Orbs -->
-  <div class="ambient-glow glow-1"></div>
-  <div class="ambient-glow glow-2"></div>
-  <div class="ambient-glow glow-3"></div>
-
-  <!-- Navigation Bar -->
+  <!-- Navigation Bar (Shuvodip Style) -->
   <header class="navbar">
     <div class="container navbar-container">
-      <a href="#hero" class="brand-logo">
-        <span class="dot"></span>
-        <span>RAKIB<span class="text-gradient">.DIPU</span></span>
+      <a href="#hero" class="brand-dot-logo">
+        <span class="brand-dot"></span>
+        <span>MD. Rakib Hassan Dipu</span>
       </a>
 
       <nav>
-        <ul class="nav-menu" id="nav-menu">
-          <li><a href="#hero" class="nav-link active">Home</a></li>
-          <li><a href="#about" class="nav-link">About</a></li>
-          <li><a href="#skills" class="nav-link">Skills</a></li>
-          <li><a href="#projects" class="nav-link">Projects</a></li>
-          <li><a href="#publications" class="nav-link">Research</a></li>
-          <li><a href="#volunteering" class="nav-link">Leadership</a></li>
-          <li><a href="#awards" class="nav-link">Awards</a></li>
-          <li><a href="#contact" class="nav-link">Contact</a></li>
+        <ul class="nav-links-center" id="nav-menu">
+          <li><a href="#hero" class="nav-tab-link active"><i class="fa-solid fa-house"></i> PROFILE</a></li>
+          <li><a href="#about" class="nav-tab-link"><i class="fa-solid fa-graduation-cap"></i> EDUCATION</a></li>
+          <li><a href="#projects" class="nav-tab-link"><i class="fa-solid fa-code"></i> PROJECTS</a></li>
+          <li><a href="#publications" class="nav-tab-link"><i class="fa-solid fa-book-bookmark"></i> RESEARCH</a></li>
+          <li><a href="#volunteering" class="nav-tab-link"><i class="fa-solid fa-hand-holding-heart"></i> LEADERSHIP</a></li>
+          <li><a href="#awards" class="nav-tab-link"><i class="fa-solid fa-trophy"></i> ACHIEVEMENTS</a></li>
         </ul>
       </nav>
 
-      <div class="nav-actions">
-        <button id="theme-toggle" class="social-btn" title="Toggle Dark/Light Mode">
-          <i class="fa-solid fa-moon"></i>
+      <div class="nav-right-actions">
+        <button id="theme-toggle" class="theme-toggle-btn" title="Toggle Theme">
+          <i class="fa-solid fa-sun"></i>
         </button>
-        <a href="assets/docs/Rakib_Hassan_Dipu_CV.pdf" id="btn-download-cv-nav" target="_blank" class="btn btn-primary btn-sm" download>
-          <i class="fa-solid fa-file-arrow-down"></i> Resume
-        </a>
-        <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Navigation Menu">
+        <a href="#contact" class="btn-contact-pill">CONTACT</a>
+        <button class="mobile-nav-toggle" id="mobile-toggle" aria-label="Toggle Navigation Menu">
           <i class="fa-solid fa-bars"></i>
         </button>
       </div>
     </div>
   </header>
 
-  <!-- Hero Section -->
-  <section class="section hero" id="hero">
-    <div class="container hero-grid">
-      <div class="hero-content">
-        <div class="status-badge">
-          <span class="status-indicator"></span>
-          <span>Open to Work & Research Opportunities</span>
+  <!-- Hero Section (2-Column Polish) -->
+  <section class="section hero-section" id="hero">
+    <div class="container hero-layout-grid">
+      
+      <!-- Left Column: Photo Card with Corner Brackets & Action Buttons -->
+      <div class="hero-left-column">
+        <div class="profile-photo-frame">
+          <img src="assets/img/avatar.png" alt="MD. Rakib Hassan Dipu" class="profile-photo-img" id="hero-avatar">
+          
+          <!-- Corner Tech Brackets -->
+          <div class="corner-bracket bracket-tl"></div>
+          <div class="corner-bracket bracket-tr"></div>
+          <div class="corner-bracket bracket-bl"></div>
+          <div class="corner-bracket bracket-br"></div>
+
+          <!-- Bottom Monospace Caption Tag -->
+          <div class="photo-caption-tag">Rakib Hassan Dipu</div>
         </div>
-        <h1 class="hero-title">
-          Hi, I'm <span class="text-gradient" id="hero-name">MD. Rakib Hassan Dipu</span>
-        </h1>
-        <div class="hero-roles">
-          <span id="role-typer"></span><span class="typing-cursor"></span>
+
+        <div class="hero-action-buttons">
+          <a href="assets/docs/Rakib_Hassan_Dipu_CV.pdf" id="btn-download-cv" target="_blank" class="btn btn-gold" download>
+            <i class="fa-solid fa-download"></i> DOWNLOAD CV
+          </a>
+          <a href="#contact" class="btn btn-dark-outline">
+            <i class="fa-regular fa-envelope"></i> CONTACT ME
+          </a>
         </div>
-        <p class="hero-description" id="hero-tagline">
-          Bridging physical hardware and intelligent algorithms to build real-world IoT, Robotics, and AI solutions.
+      </div>
+
+      <!-- Right Column: Editorial Serif Title, Equalizer & Bento Cards -->
+      <div class="hero-right-column">
+        <h1 class="hero-title-name" id="hero-name">MD. Rakib Hassan Dipu</h1>
+        
+        <div class="hero-sub-academic">Level-3 Term-2 @ IoT & Robotics Engineering, UFTB</div>
+        <div class="hero-sub-role">Hardware-Software Integration & Edge AI Specialist &bull; Researcher</div>
+
+        <!-- Equalizer Audio Wave Graphic -->
+        <div class="equalizer-container">
+          <div class="eq-bar"></div>
+          <div class="eq-bar"></div>
+          <div class="eq-bar"></div>
+          <div class="eq-bar"></div>
+          <div class="eq-bar"></div>
+        </div>
+
+        <p class="hero-bio-lead" id="hero-tagline">
+          My primary focus is on embedded systems, Edge AI, and Wi-Fi CSI spatial intelligence. I'm passionate about bridging physical hardware with machine learning algorithms, developing robust RTOS architectures, and continuously expanding my technical engineering knowledge.
         </p>
 
-        <div class="hero-cta">
-          <a href="#projects" class="btn btn-primary">
-            <i class="fa-solid fa-arrow-down"></i> View Featured Work
-          </a>
-          <a href="assets/docs/Rakib_Hassan_Dipu_CV.pdf" id="btn-download-cv" target="_blank" class="btn btn-outline" download>
-            <i class="fa-solid fa-download"></i> Download CV
-          </a>
-          <a href="#contact" class="btn btn-outline">
-            <i class="fa-regular fa-envelope"></i> Contact Me
-          </a>
-        </div>
+        <!-- Bento Grid: Current Goals & Tech Stack -->
+        <div class="hero-bento-grid">
+          <!-- Card 1: Current Goals -->
+          <div class="bento-card">
+            <div class="bento-header-label">
+              <i class="fa-solid fa-terminal"></i> CURRENT GOALS & RESEARCH
+            </div>
+            <ul class="goals-list">
+              <li>
+                <span class="arrow">&gt;</span>
+                <span>Dive deep into Wi-Fi CSI Spatial Intelligence & Camera-Free Indoor Tracking</span>
+              </li>
+              <li>
+                <span class="arrow">&gt;</span>
+                <span>Deploy lightweight Machine Learning & RTOS schedulers on ESP32-S3 microcontrollers</span>
+              </li>
+              <li>
+                <span class="arrow">&gt;</span>
+                <span>Expand expertise in Digital Twin Platforms, Edge FFT Analysis, and Autonomous Robotics</span>
+              </li>
+            </ul>
+          </div>
 
-        <div class="hero-socials" id="hero-socials">
-          <!-- Populated by main.js -->
-        </div>
-      </div>
-
-      <div class="hero-avatar-wrapper">
-        <div class="avatar-glow-ring">
-          <div class="avatar-inner">
-            <img src="assets/img/avatar.png" alt="MD. Rakib Hassan Dipu" class="avatar-img" id="hero-avatar">
+          <!-- Card 2: Tech Stack (Monospace Pills) -->
+          <div class="bento-card">
+            <div class="bento-header-label">
+              <i class="fa-solid fa-layer-group"></i> TECH STACK
+            </div>
+            <div class="tech-pills-container">
+              <span class="tech-pill">C / C++</span>
+              <span class="tech-pill">Python</span>
+              <span class="tech-pill">ESP32-S3</span>
+              <span class="tech-pill">FreeRTOS</span>
+              <span class="tech-pill">Wi-Fi CSI</span>
+              <span class="tech-pill">PyTorch</span>
+              <span class="tech-pill">Transformers (BART)</span>
+              <span class="tech-pill">Faster-Whisper</span>
+              <span class="tech-pill">Scikit-Learn</span>
+              <span class="tech-pill">FastAPI</span>
+              <span class="tech-pill">MySQL / SQLite3</span>
+              <span class="tech-pill">Altium Designer</span>
+              <span class="tech-pill">SolidWorks</span>
+              <span class="tech-pill">Git / GitHub</span>
+              <span class="tech-pill">ROS</span>
+            </div>
           </div>
         </div>
+
       </div>
+
     </div>
   </section>
 
   <!-- Stats Strip -->
-  <section class="stats-strip">
+  <section class="stats-bar-section">
     <div class="container">
       <div class="stats-grid" id="stats-container">
         <!-- Populated dynamically -->
@@ -130,97 +178,43 @@
     </div>
   </section>
 
-  <!-- About & Education Section -->
+  <!-- Education & Journey Section -->
   <section class="section" id="about">
     <div class="container">
       <div class="section-header">
-        <span class="section-tag"><i class="fa-solid fa-user"></i> ABOUT ME</span>
-        <h2 class="section-title">Background & Academic Focus</h2>
-        <p class="section-subtitle">Dedicated to solving complex engineering challenges through multidisciplinary hardware and intelligent software systems.</p>
+        <span class="section-tag"><i class="fa-solid fa-graduation-cap"></i> ACADEMIC BACKGROUND</span>
+        <h2 class="section-title">Education & Foundation</h2>
+        <p class="section-subtitle">Academic journey in IoT, Robotics Engineering, and foundational sciences.</p>
       </div>
 
-      <div class="about-grid">
-        <!-- Bio Card -->
-        <div class="bio-card glass-card reveal">
-          <h3>Engineering <span class="text-gradient">Innovator & Builder</span></h3>
-          <p id="about-bio">
-            <!-- Populated dynamically from data.js -->
-          </p>
-          <ul class="highlights-list">
-            <li>
-              <i class="fa-solid fa-circle-check"></i>
-              <span><strong>Hardware-Software Integration:</strong> Merging microcontrollers, digital signal processing (DSP), and real-time cloud interfaces.</span>
-            </li>
-            <li>
-              <i class="fa-solid fa-circle-check"></i>
-              <span><strong>Academic Research:</strong> Published peer-reviewed papers in IEEE international conferences and Taylor & Francis book series.</span>
-            </li>
-            <li>
-              <i class="fa-solid fa-circle-check"></i>
-              <span><strong>Community Leadership:</strong> Joint General Secretary at NCTF (40K+ youth) and President at BADHAN UFTB Unit.</span>
-            </li>
-          </ul>
-
-          <div style="margin-top: 2rem; display: flex; gap: 1rem; flex-wrap: wrap;">
-            <a href="#contact" class="btn btn-primary btn-sm">
-              <i class="fa-solid fa-paper-plane"></i> Get in Touch
-            </a>
-            <a href="https://github.com/rakibdipu" target="_blank" class="btn btn-outline btn-sm">
-              <i class="fa-brands fa-github"></i> GitHub Profile
-            </a>
-          </div>
-        </div>
-
-        <!-- Education Timeline -->
-        <div>
-          <h3 style="font-size: 1.45rem; font-weight: 700; margin-bottom: 1.5rem; display: flex; align-items: center; gap: 0.6rem;">
-            <i class="fa-solid fa-graduation-cap" style="color: var(--primary);"></i> Education Journey
-          </h3>
-          <div class="timeline" id="education-timeline">
-            <!-- Populated dynamically -->
-          </div>
-        </div>
+      <div class="timeline-grid" id="education-timeline">
+        <!-- Populated dynamically from data.js -->
       </div>
     </div>
   </section>
 
-  <!-- Technical Skills Section -->
-  <section class="section" id="skills">
+  <!-- Featured Projects Section -->
+  <section class="section" id="projects" style="background: var(--bg-subtle);">
     <div class="container">
-      <div class="section-header">
-        <span class="section-tag"><i class="fa-solid fa-code"></i> EXPERTISE</span>
-        <h2 class="section-title">Technical Skills & Competencies</h2>
-        <p class="section-subtitle">A comprehensive toolkit spanning embedded firmware, AI/ML models, circuit architecture, and modern full-stack systems.</p>
-      </div>
-
-      <div class="skills-grid" id="skills-container">
-        <!-- Populated dynamically -->
-      </div>
-    </div>
-  </section>
-
-  <!-- Projects Showcase Section -->
-  <section class="section" id="projects">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag"><i class="fa-solid fa-folder-open"></i> PORTFOLIO</span>
+      <div class="section-header center">
+        <span class="section-tag"><i class="fa-solid fa-code"></i> PORTFOLIO</span>
         <h2 class="section-title">Featured Projects</h2>
-        <p class="section-subtitle">Real-world applications across IoT sensing, Edge AI, robotics automation, and full-stack software architectures.</p>
+        <p class="section-subtitle">Real-world applications across Edge AI, IoT sensing, robotics automation, and full-stack software architectures.</p>
       </div>
 
       <!-- Controls: Search + Filter Tabs -->
       <div class="projects-controls">
         <div class="search-box-wrapper">
           <i class="fa-solid fa-magnifying-glass search-icon"></i>
-          <input type="text" id="project-search" class="search-input" placeholder="Search projects by title, tech stack (e.g. ESP32, Python, BART)...">
+          <input type="text" id="project-search" class="search-input" placeholder="Search projects (e.g. ESP32, Python, CSI, BART)...">
         </div>
 
         <div class="filter-tabs">
-          <button class="filter-tab active" data-category="all">All Projects</button>
-          <button class="filter-tab" data-category="iot">IoT & Embedded</button>
-          <button class="filter-tab" data-category="ai">AI & Machine Learning</button>
-          <button class="filter-tab" data-category="robotics">Robotics & Automation</button>
-          <button class="filter-tab" data-category="web">Full-Stack & Systems</button>
+          <button class="filter-tab active" data-category="all">ALL</button>
+          <button class="filter-tab" data-category="iot">IoT & EMBEDDED</button>
+          <button class="filter-tab" data-category="ai">AI & MACHINE LEARNING</button>
+          <button class="filter-tab" data-category="robotics">ROBOTICS</button>
+          <button class="filter-tab" data-category="web">FULL-STACK</button>
         </div>
       </div>
 
@@ -235,24 +229,24 @@
   <section class="section" id="publications">
     <div class="container">
       <div class="section-header">
-        <span class="section-tag"><i class="fa-solid fa-book-open"></i> ACADEMICS</span>
-        <h2 class="section-title">Research & Publications</h2>
-        <p class="section-subtitle">Peer-reviewed international conference papers, academic book chapters, and engineering research manuscripts.</p>
+        <span class="section-tag"><i class="fa-solid fa-book-bookmark"></i> RESEARCH & PAPERS</span>
+        <h2 class="section-title">Academic Publications</h2>
+        <p class="section-subtitle">Peer-reviewed international conference papers and engineering book series.</p>
       </div>
 
-      <div class="publications-grid" id="publications-container">
+      <div class="publications-list" id="publications-container">
         <!-- Populated dynamically -->
       </div>
     </div>
   </section>
 
   <!-- Volunteering & Leadership Section -->
-  <section class="section" id="volunteering">
+  <section class="section" id="volunteering" style="background: var(--bg-subtle);">
     <div class="container">
       <div class="section-header">
-        <span class="section-tag"><i class="fa-solid fa-users"></i> LEADERSHIP</span>
-        <h2 class="section-title">Leadership & Impact</h2>
-        <p class="section-subtitle">Empowering youth, driving national humanitarian causes, and leading technical communities across Bangladesh.</p>
+        <span class="section-tag"><i class="fa-solid fa-hand-holding-heart"></i> IMPACT</span>
+        <h2 class="section-title">Leadership & Volunteering</h2>
+        <p class="section-subtitle">Leading social movements, humanitarian blood drives, and technical student organizations.</p>
       </div>
 
       <div class="volunteering-grid" id="volunteering-container">
@@ -261,13 +255,13 @@
     </div>
   </section>
 
-  <!-- Awards & Honors Section -->
+  <!-- Awards Section -->
   <section class="section" id="awards">
     <div class="container">
       <div class="section-header">
-        <span class="section-tag"><i class="fa-solid fa-award"></i> MILESTONES</span>
+        <span class="section-tag"><i class="fa-solid fa-trophy"></i> ACHIEVEMENTS</span>
         <h2 class="section-title">Awards & Certifications</h2>
-        <p class="section-subtitle">Recognitions and verified credentials in engineering innovation, design competitions, and technical mastery.</p>
+        <p class="section-subtitle">Recognitions and verified credentials in competitive engineering and innovation.</p>
       </div>
 
       <div class="awards-grid" id="awards-container">
@@ -277,42 +271,42 @@
   </section>
 
   <!-- Contact Section -->
-  <section class="section" id="contact">
+  <section class="section" id="contact" style="background: var(--bg-subtle);">
     <div class="container">
       <div class="section-header">
         <span class="section-tag"><i class="fa-solid fa-envelope"></i> GET IN TOUCH</span>
-        <h2 class="section-title">Let's Connect & Collaborate</h2>
-        <p class="section-subtitle">Interested in collaborating on research, embedded engineering, AI projects, or hiring for a role? Feel free to reach out!</p>
+        <h2 class="section-title">Contact & Collaboration</h2>
+        <p class="section-subtitle">Feel free to reach out for research collaborations, engineering roles, or project inquiries.</p>
       </div>
 
-      <div class="contact-grid">
-        <!-- Contact Info Cards -->
-        <div class="contact-info-panel" id="contact-info-list">
+      <div class="contact-layout-grid">
+        <!-- Direct Contact Cards -->
+        <div class="contact-info-list" id="contact-info-list">
           <!-- Populated dynamically -->
         </div>
 
         <!-- Contact Form -->
-        <div class="contact-form-panel glass-card reveal">
-          <h3 style="font-size: 1.35rem; font-weight: 700; margin-bottom: 1.25rem;">Send a Message</h3>
+        <div class="contact-form-box box-card">
+          <h3 style="font-family: var(--font-serif); font-size: 1.45rem; color: var(--text-serif); margin-bottom: 1.25rem;">Send a Message</h3>
           <form id="contact-form">
             <div class="form-group">
               <label for="form-name" class="form-label">Your Name</label>
-              <input type="text" id="form-name" class="form-input" placeholder="e.g. Sarah Jenkins" required>
+              <input type="text" id="form-name" class="form-input" placeholder="e.g. Alex Walker" required>
             </div>
             <div class="form-group">
               <label for="form-email" class="form-label">Your Email</label>
-              <input type="email" id="form-email" class="form-input" placeholder="e.g. sarah@example.com" required>
+              <input type="email" id="form-email" class="form-input" placeholder="e.g. alex@example.com" required>
             </div>
             <div class="form-group">
               <label for="form-subject" class="form-label">Subject</label>
-              <input type="text" id="form-subject" class="form-input" placeholder="e.g. IoT Project Collaboration / Opportunity">
+              <input type="text" id="form-subject" class="form-input" placeholder="e.g. Research Collaboration / IoT Project">
             </div>
             <div class="form-group">
               <label for="form-message" class="form-label">Message</label>
               <textarea id="form-message" class="form-textarea" placeholder="Write your message here..." required></textarea>
             </div>
-            <button type="submit" class="btn btn-primary" style="width: 100%;">
-              <i class="fa-solid fa-paper-plane"></i> Send Message
+            <button type="submit" class="btn btn-gold" style="width: 100%;">
+              <i class="fa-solid fa-paper-plane"></i> SEND MESSAGE
             </button>
           </form>
         </div>
@@ -323,67 +317,50 @@
   <!-- Footer -->
   <footer class="footer">
     <div class="container">
-      <div class="footer-grid">
-        <div class="footer-bio">
-          <a href="#hero" class="brand-logo" style="margin-bottom: 0.5rem; display: inline-flex;">
-            <span class="dot"></span>
-            <span>RAKIB<span class="text-gradient">.DIPU</span></span>
+      <div class="footer-top-grid">
+        <div>
+          <a href="#hero" class="brand-dot-logo" style="margin-bottom: 0.5rem; display: inline-flex;">
+            <span class="brand-dot"></span>
+            <span>MD. Rakib Hassan Dipu</span>
           </a>
-          <p>IoT and Robotics Engineering student at University of Frontier Technology, Bangladesh. Building scalable Edge AI, embedded systems, and intelligent digital twin platforms.</p>
+          <p style="color: var(--text-muted); font-size: 0.92rem; max-width: 480px; margin-top: 0.5rem;">
+            IoT and Robotics Engineering student at University of Frontier Technology, Bangladesh. Building scalable Edge AI, embedded systems, and intelligent digital twin platforms.
+          </p>
         </div>
 
-        <div style="display: flex; gap: 2.5rem; flex-wrap: wrap;">
-          <div>
-            <h4 style="font-size: 0.95rem; font-weight: 700; margin-bottom: 0.75rem; color: var(--text-main);">Navigation</h4>
-            <ul style="list-style: none; display: flex; flex-direction: column; gap: 0.4rem; font-size: 0.88rem;">
-              <li><a href="#about" style="color: var(--text-muted); text-decoration: none;">About Me</a></li>
-              <li><a href="#projects" style="color: var(--text-muted); text-decoration: none;">Projects</a></li>
-              <li><a href="#publications" style="color: var(--text-muted); text-decoration: none;">Research</a></li>
-              <li><a href="#contact" style="color: var(--text-muted); text-decoration: none;">Contact</a></li>
-            </ul>
-          </div>
-
-          <div>
-            <h4 style="font-size: 0.95rem; font-weight: 700; margin-bottom: 0.75rem; color: var(--text-main);">Social</h4>
-            <ul style="list-style: none; display: flex; flex-direction: column; gap: 0.4rem; font-size: 0.88rem;">
-              <li><a href="https://github.com/rakibdipu" target="_blank" style="color: var(--text-muted); text-decoration: none;"><i class="fa-brands fa-github"></i> GitHub</a></li>
-              <li><a href="https://linkedin.com/in/rakibhassandipu" target="_blank" style="color: var(--text-muted); text-decoration: none;"><i class="fa-brands fa-linkedin"></i> LinkedIn</a></li>
-              <li><a href="https://codeforces.com/profile/Hard_lolly" target="_blank" style="color: var(--text-muted); text-decoration: none;"><i class="fa-solid fa-code"></i> Codeforces</a></li>
-            </ul>
-          </div>
+        <div style="display: flex; gap: 2rem; font-family: var(--font-mono); font-size: 0.82rem;">
+          <a href="https://github.com/rakibdipu" target="_blank" style="color: var(--text-muted); text-decoration: none;"><i class="fa-brands fa-github"></i> GITHUB</a>
+          <a href="https://linkedin.com/in/rakibhassandipu" target="_blank" style="color: var(--text-muted); text-decoration: none;"><i class="fa-brands fa-linkedin"></i> LINKEDIN</a>
+          <a href="https://codeforces.com/profile/Hard_lolly" target="_blank" style="color: var(--text-muted); text-decoration: none;"><i class="fa-solid fa-code"></i> CODEFORCES</a>
         </div>
       </div>
 
-      <div class="footer-bottom">
-        <div>
-          &copy; <span id="current-year">2026</span> <strong>MD. Rakib Hassan Dipu</strong>. All rights reserved.
-        </div>
-        <div>
-          Designed & Built with modern web standards.
-        </div>
+      <div class="footer-bottom-bar">
+        <div>&copy; <span id="current-year">2026</span> MD. Rakib Hassan Dipu. All rights reserved.</div>
+        <div>Engineered with precision for Web & Research.</div>
       </div>
     </div>
   </footer>
 
-  <!-- Project Details Modal Popup -->
+  <!-- Modal Popup -->
   <div class="modal-overlay" id="project-modal">
     <div class="modal-content">
       <div class="modal-header">
-        <div style="font-size: 1.1rem; font-weight: 700; color: var(--primary);">Project Overview</div>
+        <div style="font-family: var(--font-mono); font-size: 0.85rem; color: var(--accent-gold); text-transform: uppercase;">PROJECT OVERVIEW</div>
         <button class="modal-close-btn" onclick="closeProjectModal()" aria-label="Close modal">
           <i class="fa-solid fa-xmark"></i>
         </button>
       </div>
       <div class="modal-body" id="modal-project-details">
-        <!-- Injected dynamically by openProjectModal() -->
+        <!-- Injected dynamically -->
       </div>
     </div>
   </div>
 
-  <!-- Toast Notification Container -->
+  <!-- Toast Container -->
   <div class="toast-container" id="toast-container"></div>
 
-  <!-- JavaScript Scripts -->
+  <!-- Scripts -->
   <script src="js/data.js"></script>
   <script src="js/main.js"></script>
 </body>
