@@ -1,13 +1,13 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta http-equiv="X-UA-Compatible" content="ie=edge">
   
   <!-- Primary Meta Tags -->
-  <title>MD. Rakib Hassan Dipu | IoT & Robotics Engineer | AI & Embedded Systems Specialist</title>
-  <meta name="title" content="MD. Rakib Hassan Dipu | IoT & Robotics Engineer | AI & Embedded Systems Specialist">
+  <title>MD. Rakib Hassan Dipu | IoT & Robotics Engineer | AI Developer</title>
+  <meta name="title" content="MD. Rakib Hassan Dipu | IoT & Robotics Engineer | AI Developer">
   <meta name="description" content="Personal portfolio of MD. Rakib Hassan Dipu - IoT and Robotics Engineering student at UFTB, AI Researcher, Embedded Systems, FreeRTOS, Wi-Fi CSI, and Full-Stack Developer.">
   <meta name="keywords" content="MD Rakib Hassan Dipu, Rakib Dipu, IoT Engineer, Robotics Engineer, Embedded Systems, FreeRTOS, ESP32-S3, Wi-Fi CSI, Artificial Intelligence, Portfolio">
   <meta name="author" content="MD. Rakib Hassan Dipu">
@@ -22,10 +22,10 @@
   <!-- Favicon -->
   <link rel="icon" type="image/png" href="assets/img/avatar.png">
 
-  <!-- Google Fonts: Plus Jakarta Sans & JetBrains Mono -->
+  <!-- Google Fonts: Plus Jakarta Sans, Inter, JetBrains Mono -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
   <!-- Font Awesome 6 Icons -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
@@ -36,11 +36,10 @@
 </head>
 <body>
 
-  <!-- Ambient Glow Effects -->
+  <!-- Subtle Ambient Glow Orbs -->
   <div class="ambient-glow glow-1"></div>
   <div class="ambient-glow glow-2"></div>
   <div class="ambient-glow glow-3"></div>
-  <div class="bg-grid-pattern"></div>
 
   <!-- Navigation Bar -->
   <header class="navbar">
@@ -64,8 +63,8 @@
       </nav>
 
       <div class="nav-actions">
-        <button id="theme-toggle" class="social-btn" title="Toggle Theme">
-          <i class="fa-solid fa-sun"></i>
+        <button id="theme-toggle" class="social-btn" title="Toggle Dark/Light Mode">
+          <i class="fa-solid fa-moon"></i>
         </button>
         <a href="assets/docs/Rakib_Hassan_Dipu_CV.pdf" id="btn-download-cv-nav" target="_blank" class="btn btn-primary btn-sm" download>
           <i class="fa-solid fa-file-arrow-down"></i> Resume
@@ -83,7 +82,7 @@
       <div class="hero-content">
         <div class="status-badge">
           <span class="status-indicator"></span>
-          <span>Open to Work & Research Collaboration</span>
+          <span>Open to Work & Research Opportunities</span>
         </div>
         <h1 class="hero-title">
           Hi, I'm <span class="text-gradient" id="hero-name">MD. Rakib Hassan Dipu</span>
@@ -97,10 +96,13 @@
 
         <div class="hero-cta">
           <a href="#projects" class="btn btn-primary">
-            <i class="fa-solid fa-microchip"></i> Explore Projects
+            <i class="fa-solid fa-arrow-down"></i> View Featured Work
           </a>
           <a href="assets/docs/Rakib_Hassan_Dipu_CV.pdf" id="btn-download-cv" target="_blank" class="btn btn-outline" download>
             <i class="fa-solid fa-download"></i> Download CV
+          </a>
+          <a href="#contact" class="btn btn-outline">
+            <i class="fa-regular fa-envelope"></i> Contact Me
           </a>
         </div>
 
@@ -114,16 +116,6 @@
           <div class="avatar-inner">
             <img src="assets/img/avatar.png" alt="MD. Rakib Hassan Dipu" class="avatar-img" id="hero-avatar">
           </div>
-        </div>
-
-        <!-- Floating Badges -->
-        <div class="floating-badge badge-iot">
-          <i class="fa-solid fa-tower-broadcast"></i>
-          <span>ESP32 & Wi-Fi CSI</span>
-        </div>
-        <div class="floating-badge badge-ai">
-          <i class="fa-solid fa-brain"></i>
-          <span>Edge AI & Transformers</span>
         </div>
       </div>
     </div>
@@ -143,29 +135,29 @@
     <div class="container">
       <div class="section-header">
         <span class="section-tag"><i class="fa-solid fa-user"></i> ABOUT ME</span>
-        <h2 class="section-title">Engineering Mindset & Academic Background</h2>
-        <p class="section-subtitle">Dedicated to solving complex engineering problems through multidisciplinary hardware and software systems.</p>
+        <h2 class="section-title">Background & Academic Focus</h2>
+        <p class="section-subtitle">Dedicated to solving complex engineering challenges through multidisciplinary hardware and intelligent software systems.</p>
       </div>
 
       <div class="about-grid">
         <!-- Bio Card -->
         <div class="bio-card glass-card reveal">
-          <h3>Passionate <span class="text-gradient">Innovator & Builder</span></h3>
+          <h3>Engineering <span class="text-gradient">Innovator & Builder</span></h3>
           <p id="about-bio">
             <!-- Populated dynamically from data.js -->
           </p>
           <ul class="highlights-list">
             <li>
               <i class="fa-solid fa-circle-check"></i>
-              <span><strong>Hardware-Software Mastery:</strong> Seamlessly integrating microcontrollers, DSP filters, and real-time cloud interfaces.</span>
+              <span><strong>Hardware-Software Integration:</strong> Merging microcontrollers, digital signal processing (DSP), and real-time cloud interfaces.</span>
             </li>
             <li>
               <i class="fa-solid fa-circle-check"></i>
-              <span><strong>Peer-Reviewed Research:</strong> Published in IEEE conferences and international academic book chapters.</span>
+              <span><strong>Academic Research:</strong> Published peer-reviewed papers in IEEE international conferences and Taylor & Francis book series.</span>
             </li>
             <li>
               <i class="fa-solid fa-circle-check"></i>
-              <span><strong>Proven Leadership:</strong> Joint General Secretary at NCTF (40K+ youth members) and President at BADHAN UFTB.</span>
+              <span><strong>Community Leadership:</strong> Joint General Secretary at NCTF (40K+ youth) and President at BADHAN UFTB Unit.</span>
             </li>
           </ul>
 
@@ -193,12 +185,12 @@
   </section>
 
   <!-- Technical Skills Section -->
-  <section class="section" id="skills" style="background: rgba(0,0,0,0.15);">
+  <section class="section" id="skills">
     <div class="container">
       <div class="section-header">
         <span class="section-tag"><i class="fa-solid fa-code"></i> EXPERTISE</span>
-        <h2 class="section-title">Technical Skills & Core Competencies</h2>
-        <p class="section-subtitle">A comprehensive toolkit spanning embedded firmware, AI/ML models, circuit architecture, and modern full-stack web platforms.</p>
+        <h2 class="section-title">Technical Skills & Competencies</h2>
+        <p class="section-subtitle">A comprehensive toolkit spanning embedded firmware, AI/ML models, circuit architecture, and modern full-stack systems.</p>
       </div>
 
       <div class="skills-grid" id="skills-container">
@@ -212,15 +204,15 @@
     <div class="container">
       <div class="section-header">
         <span class="section-tag"><i class="fa-solid fa-folder-open"></i> PORTFOLIO</span>
-        <h2 class="section-title">Featured Engineering Projects</h2>
-        <p class="section-subtitle">Real-world applications across IoT sensing, Edge AI, robotics automation, and full-stack software systems.</p>
+        <h2 class="section-title">Featured Projects</h2>
+        <p class="section-subtitle">Real-world applications across IoT sensing, Edge AI, robotics automation, and full-stack software architectures.</p>
       </div>
 
       <!-- Controls: Search + Filter Tabs -->
       <div class="projects-controls">
         <div class="search-box-wrapper">
           <i class="fa-solid fa-magnifying-glass search-icon"></i>
-          <input type="text" id="project-search" class="search-input" placeholder="Search projects by title, tech stack (e.g. ESP32, Python, ML)...">
+          <input type="text" id="project-search" class="search-input" placeholder="Search projects by title, tech stack (e.g. ESP32, Python, BART)...">
         </div>
 
         <div class="filter-tabs">
@@ -240,12 +232,12 @@
   </section>
 
   <!-- Research & Publications Section -->
-  <section class="section" id="publications" style="background: rgba(0,0,0,0.15);">
+  <section class="section" id="publications">
     <div class="container">
       <div class="section-header">
         <span class="section-tag"><i class="fa-solid fa-book-open"></i> ACADEMICS</span>
         <h2 class="section-title">Research & Publications</h2>
-        <p class="section-subtitle">Peer-reviewed international conference papers, book chapters, and engineering research manuscripts.</p>
+        <p class="section-subtitle">Peer-reviewed international conference papers, academic book chapters, and engineering research manuscripts.</p>
       </div>
 
       <div class="publications-grid" id="publications-container">
@@ -259,8 +251,8 @@
     <div class="container">
       <div class="section-header">
         <span class="section-tag"><i class="fa-solid fa-users"></i> LEADERSHIP</span>
-        <h2 class="section-title">Leadership & Social Impact</h2>
-        <p class="section-subtitle">Empowering youth, driving national humanitarian causes, and leading technological communities across Bangladesh.</p>
+        <h2 class="section-title">Leadership & Impact</h2>
+        <p class="section-subtitle">Empowering youth, driving national humanitarian causes, and leading technical communities across Bangladesh.</p>
       </div>
 
       <div class="volunteering-grid" id="volunteering-container">
@@ -270,12 +262,12 @@
   </section>
 
   <!-- Awards & Honors Section -->
-  <section class="section" id="awards" style="background: rgba(0,0,0,0.15);">
+  <section class="section" id="awards">
     <div class="container">
       <div class="section-header">
         <span class="section-tag"><i class="fa-solid fa-award"></i> MILESTONES</span>
         <h2 class="section-title">Awards & Certifications</h2>
-        <p class="section-subtitle">Recognitions and verified credentials in innovation, competitive design, and technical mastery.</p>
+        <p class="section-subtitle">Recognitions and verified credentials in engineering innovation, design competitions, and technical mastery.</p>
       </div>
 
       <div class="awards-grid" id="awards-container">
@@ -289,7 +281,7 @@
     <div class="container">
       <div class="section-header">
         <span class="section-tag"><i class="fa-solid fa-envelope"></i> GET IN TOUCH</span>
-        <h2 class="section-title">Let's Collaborate & Build</h2>
+        <h2 class="section-title">Let's Connect & Collaborate</h2>
         <p class="section-subtitle">Interested in collaborating on research, embedded engineering, AI projects, or hiring for a role? Feel free to reach out!</p>
       </div>
 
@@ -301,19 +293,19 @@
 
         <!-- Contact Form -->
         <div class="contact-form-panel glass-card reveal">
-          <h3 style="font-size: 1.35rem; font-weight: 700; margin-bottom: 1.25rem;">Send a Direct Message</h3>
+          <h3 style="font-size: 1.35rem; font-weight: 700; margin-bottom: 1.25rem;">Send a Message</h3>
           <form id="contact-form">
             <div class="form-group">
               <label for="form-name" class="form-label">Your Name</label>
-              <input type="text" id="form-name" class="form-input" placeholder="e.g. John Doe" required>
+              <input type="text" id="form-name" class="form-input" placeholder="e.g. Sarah Jenkins" required>
             </div>
             <div class="form-group">
               <label for="form-email" class="form-label">Your Email</label>
-              <input type="email" id="form-email" class="form-input" placeholder="e.g. john@example.com" required>
+              <input type="email" id="form-email" class="form-input" placeholder="e.g. sarah@example.com" required>
             </div>
             <div class="form-group">
               <label for="form-subject" class="form-label">Subject</label>
-              <input type="text" id="form-subject" class="form-input" placeholder="e.g. IoT Project Collaboration / Internship Opportunity">
+              <input type="text" id="form-subject" class="form-input" placeholder="e.g. IoT Project Collaboration / Opportunity">
             </div>
             <div class="form-group">
               <label for="form-message" class="form-label">Message</label>
@@ -340,9 +332,9 @@
           <p>IoT and Robotics Engineering student at University of Frontier Technology, Bangladesh. Building scalable Edge AI, embedded systems, and intelligent digital twin platforms.</p>
         </div>
 
-        <div style="display: flex; gap: 2rem; flex-wrap: wrap;">
+        <div style="display: flex; gap: 2.5rem; flex-wrap: wrap;">
           <div>
-            <h4 style="font-size: 0.95rem; font-weight: 700; margin-bottom: 0.75rem; color: var(--text-main);">Quick Links</h4>
+            <h4 style="font-size: 0.95rem; font-weight: 700; margin-bottom: 0.75rem; color: var(--text-main);">Navigation</h4>
             <ul style="list-style: none; display: flex; flex-direction: column; gap: 0.4rem; font-size: 0.88rem;">
               <li><a href="#about" style="color: var(--text-muted); text-decoration: none;">About Me</a></li>
               <li><a href="#projects" style="color: var(--text-muted); text-decoration: none;">Projects</a></li>
@@ -367,7 +359,7 @@
           &copy; <span id="current-year">2026</span> <strong>MD. Rakib Hassan Dipu</strong>. All rights reserved.
         </div>
         <div>
-          Designed & Engineered with <span style="color: #ef4444;">&hearts;</span> for Web & Open Source.
+          Designed & Built with modern web standards.
         </div>
       </div>
     </div>
@@ -377,7 +369,7 @@
   <div class="modal-overlay" id="project-modal">
     <div class="modal-content">
       <div class="modal-header">
-        <div style="font-size: 1.1rem; font-weight: 700; color: var(--primary-light);">Project Details</div>
+        <div style="font-size: 1.1rem; font-weight: 700; color: var(--primary);">Project Overview</div>
         <button class="modal-close-btn" onclick="closeProjectModal()" aria-label="Close modal">
           <i class="fa-solid fa-xmark"></i>
         </button>

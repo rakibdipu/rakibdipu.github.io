@@ -26,6 +26,9 @@ document.addEventListener('DOMContentLoaded', () => {
   initScrollAnimations();
   initThemeToggle();
   initContactForm(data.personal.email);
+
+  const yr = document.getElementById('current-year');
+  if (yr) yr.textContent = new Date().getFullYear();
 });
 
 /* ==========================================================================
@@ -649,7 +652,7 @@ function initThemeToggle() {
   const toggleBtn = document.getElementById('theme-toggle');
   if (!toggleBtn) return;
 
-  const savedTheme = localStorage.getItem('rakib_portfolio_theme') || 'dark';
+  const savedTheme = localStorage.getItem('rakib_portfolio_theme') || 'light';
   document.documentElement.setAttribute('data-theme', savedTheme);
   updateThemeIcon(savedTheme);
 
