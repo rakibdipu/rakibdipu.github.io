@@ -26,7 +26,7 @@ const portfolioData = {
     location: "Gazipur / Dhaka, Bangladesh",
     email: "rakibdipu007@gmail.com",
     phone: "+880 1734-738311",
-    avatar: "assets/img/avatar.png",
+    avatar: "assets/img/profile_rakib.png?v=2",
     resumeUrl: "assets/docs/Rakib_Hassan_Dipu_CV.pdf",
     availability: "Available for Research, Internships & Engineering Roles",
     statusBadge: "Open to Work & Research Collaboration"
