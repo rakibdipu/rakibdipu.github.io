@@ -176,7 +176,11 @@ function renderProjects() {
       <div class="project-card-footer">
         <div class="project-action-links">
           ${p.github ? `<a href="${p.github}" target="_blank" rel="noopener noreferrer" class="project-link-btn"><i class="fa-brands fa-github"></i> CODE</a>` : ''}
-          ${p.demo ? `<a href="${p.demo}" target="_blank" rel="noopener noreferrer" class="project-link-btn"><i class="fa-solid fa-arrow-up-right-from-square"></i> DEMO</a>` : ''}
+          ${p.demo ? (
+            p.demo.includes('ieeexplore') 
+              ? `<a href="${p.demo}" target="_blank" rel="noopener noreferrer" class="project-link-btn" style="color: var(--accent-gold);"><i class="fa-solid fa-scroll"></i> IEEE PAPER</a>`
+              : `<a href="${p.demo}" target="_blank" rel="noopener noreferrer" class="project-link-btn"><i class="fa-solid fa-arrow-up-right-from-square"></i> DEMO</a>`
+          ) : ''}
         </div>
         <button class="project-modal-trigger" onclick="openProjectModal('${p.id}')">
           DETAILS &rarr;
@@ -233,15 +237,23 @@ window.openProjectModal = function(projectId) {
 
       <div style="display: flex; gap: 1rem; flex-wrap: wrap; padding-top: 1.25rem; border-top: 1px solid var(--border-color);">
         ${project.github ? `
-          <a href="${project.github}" target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-sm">
+          <a href="${project.github}" target="_blank" rel="noopener noreferrer" class="btn btn-dark-outline btn-sm">
             <i class="fa-brands fa-github"></i> GITHUB REPO
           </a>
         ` : ''}
-        ${project.demo ? `
-          <a href="${project.demo}" target="_blank" rel="noopener noreferrer" class="btn btn-dark-outline btn-sm">
-            <i class="fa-solid fa-arrow-up-right-from-square"></i> LIVE DEMO
-          </a>
-        ` : ''}
+        ${project.demo ? (
+          project.demo.includes('ieeexplore')
+            ? `
+              <a href="${project.demo}" target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-sm">
+                <i class="fa-solid fa-scroll"></i> READ ON IEEE XPLORE
+              </a>
+            `
+            : `
+              <a href="${project.demo}" target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-sm">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i> LIVE DEMO
+              </a>
+            `
+        ) : ''}
       </div>
     </div>
   `;
@@ -286,7 +298,12 @@ function initPublications(publications) {
       <div class="pub-abstract-box">
         <strong>Abstract:</strong> ${pub.abstract}
       </div>
-      <div>
+      <div style="display: flex; gap: 0.75rem; flex-wrap: wrap;">
+        ${pub.url ? `
+          <a href="${pub.url}" target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-sm">
+            <i class="fa-solid fa-arrow-up-right-from-square"></i> VIEW ON IEEE XPLORE
+          </a>
+        ` : ''}
         <button class="btn btn-dark-outline btn-sm" onclick="copyBibtex(${idx})">
           <i class="fa-solid fa-quote-right"></i> COPY BIBTEX
         </button>

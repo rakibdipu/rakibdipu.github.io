@@ -13,8 +13,8 @@ Welcome to your personal portfolio website! This modern, high-tech, responsive s
   - Category filters: `All`, `IoT & Embedded`, `AI & Machine Learning`, `Robotics & Automation`, `Full-Stack & Systems`.
   - Detailed modal popups with bulleted technical highlights, repository links, and live demo buttons.
 - **Academic Research & Publications**:
-  - Displays conference papers (IEEE RAAICON 2025, ECCT 2026 / Taylor & Francis) with abstracts.
-  - One-click **"Copy BibTeX Citation"** button with toast alert.
+  - **IEEE Xplore Published Paper**: [Lightweight IoT-Driven Panic Attack Detection and Caregiver Alert System for Autism Spectrum Disorder](https://ieeexplore.ieee.org/document/11502258) (IEEE RAAICON 2025).
+  - Displays conference papers (IEEE RAAICON 2025, ECCT 2026 / Taylor & Francis) with abstracts, direct IEEE document links, and one-click **"Copy BibTeX Citation"** with toast alert.
 - **Leadership & Impact Highlights**:
   - Prominent showcase for National Children's Task Force (NCTF), BADHAN UFTB, and UFTB Robotics Club.
 - **Direct Resume Download**:
