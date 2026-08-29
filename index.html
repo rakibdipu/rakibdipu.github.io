@@ -5,11 +5,32 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
   <meta http-equiv="X-UA-Compatible" content="ie=edge">
   
-  <title>MD. Rakib Hassan Dipu | IoT & Robotics Engineer | AI Developer</title>
-  <meta name="description" content="Personal portfolio of MD. Rakib Hassan Dipu - IoT & Robotics Engineer, AI Researcher, Embedded Systems & Wi-Fi CSI Specialist.">
-  
+  <title>MD. Rakib Hassan Dipu | IoT & Robotics Engineer | IEEE Published Researcher</title>
+  <meta name="description" content="Portfolio of MD. Rakib Hassan Dipu — IoT & Robotics Engineer, IEEE-published researcher, Edge AI & Wi-Fi CSI specialist. B.Sc. student at UFTB Bangladesh.">
+  <meta name="keywords" content="Rakib Hassan Dipu, IoT Engineer, Robotics, ESP32, Wi-Fi CSI, Edge AI, Embedded Systems, IEEE, Bangladesh, UFTB, FreeRTOS, Machine Learning">
+  <meta name="author" content="MD. Rakib Hassan Dipu">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://rakibdipu.github.io/">
+
+  <!-- Open Graph (Facebook / LinkedIn) -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://rakibdipu.github.io/">
+  <meta property="og:title" content="MD. Rakib Hassan Dipu | IoT & Robotics Engineer | IEEE Researcher">
+  <meta property="og:description" content="IEEE-published IoT & Robotics Engineer. Wi-Fi CSI indoor localization, Bridge SHM Digital Twin, Edge AI, FreeRTOS. ImpactX 2026 Finalist.">
+  <meta property="og:image" content="https://rakibdipu.github.io/assets/img/profile_rakib.png">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:site_name" content="Rakib Hassan Dipu — Portfolio">
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="MD. Rakib Hassan Dipu | IoT & Robotics Engineer">
+  <meta name="twitter:description" content="IEEE-published researcher. Wi-Fi CSI, Bridge SHM, Edge AI, FreeRTOS. ImpactX 2026 Finalist.">
+  <meta name="twitter:image" content="https://rakibdipu.github.io/assets/img/profile_rakib.png">
+
   <!-- Favicon -->
   <link rel="icon" type="image/png" href="assets/img/profile_rakib.png?v=2">
+  <link rel="apple-touch-icon" href="assets/img/profile_rakib.png?v=2">
+
 
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -18,6 +39,34 @@
   
   <!-- Font Awesome 6 -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- JSON-LD Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "MD. Rakib Hassan Dipu",
+    "url": "https://rakibdipu.github.io/",
+    "image": "https://rakibdipu.github.io/assets/img/profile_rakib.png",
+    "sameAs": [
+      "https://github.com/rakibdipu",
+      "https://linkedin.com/in/rakibhassandipu",
+      "https://ieeexplore.ieee.org/author/982739163"
+    ],
+    "jobTitle": "IoT & Robotics Engineering Student",
+    "affiliation": {
+      "@type": "Organization",
+      "name": "University of Frontier Technology Bangladesh (UFTB)"
+    },
+    "email": "rakibdipu007@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Gazipur",
+      "addressCountry": "BD"
+    },
+    "description": "IEEE-published IoT & Robotics Engineering undergraduate at UFTB Bangladesh. Specializes in Edge AI, Wi-Fi CSI spatial intelligence, FreeRTOS, embedded systems, and machine learning."
+  }
+  </script>
 
   <!-- Self-Contained Mobile-First Responsive CSS -->
   <style>
@@ -1325,6 +1374,56 @@
         font-size: 0.72rem;
       }
     }
+
+    /* Mobile-only nav item (CONTACT in drawer) */
+    .mobile-only-nav-item { display: none; }
+    @media (max-width: 900px) {
+      .mobile-only-nav-item { display: block; }
+    }
+
+    /* Scroll Reveal Animation */
+    .reveal {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 0.55s ease, transform 0.55s ease;
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Back-to-Top Button */
+    #back-to-top {
+      position: fixed;
+      bottom: 1.75rem;
+      right: 1.5rem;
+      z-index: 9000;
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      background: var(--accent-gold);
+      color: var(--bg-main);
+      border: none;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1rem;
+      box-shadow: 0 4px 18px rgba(229,168,82,0.35);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.3s, transform 0.3s;
+      transform: translateY(8px);
+    }
+    #back-to-top.show {
+      opacity: 1;
+      pointer-events: auto;
+      transform: translateY(0);
+    }
+    #back-to-top:hover {
+      background: var(--accent-teal);
+      box-shadow: 0 4px 18px rgba(45,212,191,0.35);
+    }
   </style>
 </head>
 <body>
@@ -1345,6 +1444,7 @@
           <li><a href="#publications" class="nav-tab-link"><i class="fa-solid fa-book-bookmark"></i> RESEARCH</a></li>
           <li><a href="#volunteering" class="nav-tab-link"><i class="fa-solid fa-hand-holding-heart"></i> LEADERSHIP</a></li>
           <li><a href="#awards" class="nav-tab-link"><i class="fa-solid fa-trophy"></i> ACHIEVEMENTS</a></li>
+          <li class="mobile-only-nav-item"><a href="#contact" class="nav-tab-link"><i class="fa-solid fa-envelope"></i> CONTACT</a></li>
         </ul>
       </nav>
 
@@ -1641,5 +1741,33 @@
   <!-- Scripts -->
   <script src="js/data.js"></script>
   <script src="js/main.js"></script>
+
+  <!-- Back-to-Top Button -->
+  <button id="back-to-top" aria-label="Back to top" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+    <i class="fa-solid fa-chevron-up"></i>
+  </button>
+
+  <script>
+    // Back-to-top visibility
+    (function(){
+      const btn = document.getElementById('back-to-top');
+      window.addEventListener('scroll', function(){
+        if(window.scrollY > 400){ btn.classList.add('show'); }
+        else { btn.classList.remove('show'); }
+      }, {passive:true});
+    })();
+
+    // Scroll reveal
+    (function(){
+      const targets = document.querySelectorAll(
+        '.section-header, .project-card, .pub-card, .award-card, .edu-card, .vol-card, .stat-box, .hero-right-column, .hero-left-column, .bento-grid, .skills-grid, .contact-section .container > *'
+      );
+      targets.forEach(el => el.classList.add('reveal'));
+      const io = new IntersectionObserver((entries)=>{
+        entries.forEach(e => { if(e.isIntersecting){ e.target.classList.add('visible'); io.unobserve(e.target); } });
+      }, { threshold: 0.1 });
+      targets.forEach(el => io.observe(el));
+    })();
+  </script>
 </body>
 </html>

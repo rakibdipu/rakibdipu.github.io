@@ -1,0 +1,817 @@
+0 notifications total
+
+Skip to search
+
+Skip to main content
+
+Keyboard shortcuts
+Close jump menu
+Search
+new feed updates notifications
+Home
+My Network
+Jobs
+Messaging
+Notifications
+Rakib Hassan Dipu
+Me
+
+For Business
+Try Premium for ৳0
+Rakib Hassan Dipu
+Rakib Hassan Dipu
+Student at University of Frontier Technology, Bangladesh
+Followers
+252
+All activity
+
+Posts
+
+Comments
+
+Images
+
+Documents
+
+Reactions
+
+Filter by:
+All
+Loaded 20 Posts posts
+Feed post number 1
+View Rakib Hassan Dipu’s open to work graphic link
+Rakib Hassan Dipu
+ • You
+Student at University of Frontier Technology, Bangladesh
+12m •  
+
+Stumbled upon my old files today and found a project I built back in my 1st year! 📁💡🇧🇩
+It was a basic Travel Management system created for an Object-Oriented Programming (OOP) course. Back then, with beginner-level understanding, it was just a simple console program with basic file handling.
+Looking at it today with deeper software engineering maturity and knowledge from our Database Management Systems (DBMS) course, I decided to give it a complete architectural overhaul and transform it into a production-grade platform: TravelBD.
+Key Engineering Upgrades:
+✅ C++ OOP 2.0: Abstract Base Classes, Dynamic Polymorphism, and Strategy Pattern for multi-channel payments (bKash, Nagad, Cards & Travel Wallet).
+✅ Graph Theory & Dijkstra Routing: Shortest highway path calculation across 21 Bangladesh districts with real-time waypoint reconstruction, fares, and speed estimators.
+✅ Persistent Relational Database: Full SQLite3 backend with a lightweight REST API and automatic 2-way synchronization with C++ data files.
+✅ Modern Interactive Web SPA: Dynamic SVG Route Map visualizer, Tourism 60-30-10 UI framework, digital boarding passes with barcodes, and Admin analytics.
+It’s always fulfilling to see how applying accumulated knowledge from multiple courses can turn a simple student project into a full-stack, scalable application! 🚀
+📂 GitHub Repository: https://lnkd.in/gfAJcZqK
+hashtag#SoftwareEngineering hashtag#OOP hashtag#DBMS hashtag#SQLite hashtag#CPlusPlus hashtag#Dijkstra hashtag#GraphTheory hashtag#WebDevelopment hashtag#FullStack hashtag#StudentDeveloper
+
+View image
+
+View image
+
+View image
+Activate to view larger image,
+
+Like
+
+Comment
+
+Repost
+
+Send
+14 impressions
+View analytics
+Feed post number 2
+View Rakib Hassan Dipu’s open to work graphic link
+Rakib Hassan Dipu
+ • You
+Student at University of Frontier Technology, Bangladesh
+20h •  
+
+🎬 From watching Marvel theories to building my own AI Video Summarizer! 🚀
+As a huge Marvel fan, I spend a lot of time watching video breakdowns, lore explanations, and theory videos on YouTube. To save time, I often used third-party video summarizers, but eventually thought: "Why not build my own end-to-end AI video summarizer from scratch?"
+Back in 2025, I initially developed this as a fun, terminal-based CLI tool. Last night, I decided to give it a massive architectural overhaul and turn it into a modern, full-stack AI web application!
+💡 Key upgrades in the new version:
+⚡ Upgraded to Faster-Whisper: Switched to CTranslate2 with int8 quantization and multi-threaded CPU acceleration—making audio transcription 4–5x faster!
+📝 Abstractive Summarization: Powered by Hugging Face's BART (facebook/bart-large-cnn) with token-level chunking to extract key takeaways and bullet points.
+⏱️ Sentence-Level Timestamps: Generates exact [mm:ss] timestamped transcripts so users can jump directly to key moments in the video.
+🌐 Modern Dark-Orange Web UI: Replaced the CLI with an asynchronous, responsive web interface featuring real-time percentage and stage-by-stage progress tracking.
+💾 Smart Caching System: Integrated MD5-based local caching to instantly load previously processed videos without re-downloading or re-transcribing.
+It is always rewarding to revisit an old project, optimize its performance, and transform a simple script into a portfolio-ready product! 💡
+🔗 GitHub Repository: https://lnkd.in/gb5TyFiJ
+
+
+
+🛠️ Tech Stack: Python, Faster-Whisper, Hugging Face Transformers (BART), PyTorch, Flask, FFmpeg, yt-dlp.
+hashtag#ArtificialIntelligence hashtag#MachineLearning hashtag#Python hashtag#NLP hashtag#WhisperAI hashtag#HuggingFace hashtag#OpenSource hashtag#FullStackAI hashtag#DeepLearning hashtag#WebDevelopment hashtag#Portfolio hashtag#SoftwareEngineering
+Activate to view larger image,
+graphical user interface, website
+Activate to view larger image,
+lovelike
+2
+Akibul Hasan Anik and 1 other
+
+Like
+
+Comment
+
+Repost
+
+Send
+139 impressions
+View analytics
+Feed post number 3
+View Rakib Hassan Dipu’s open to work graphic link
+Rakib Hassan Dipu
+ • You
+Student at University of Frontier Technology, Bangladesh
+1d •  
+
+Revisiting an old fun project of mine today: BuyerBot AI 🛒🤖!
+I originally built this as a fun experiment to see how smoothly I could create a smart shopping assistant using React. Recently, I decided to dust it off, give the UI a major facelift, and refine the architecture.
+It's essentially a mock AI chatbot designed to help users with order tracking, return policies, shipping info, and finding deals—complete with simulated web searches!
+✨ What makes it cool: 🔹 Interactive Glassmorphism UI: Dark theme, animated gradients, and glowing typing indicators. 🔹 Smart Response Engine: Handles keywords to generate helpful formatted responses and suggestion chips. 🔹 Standalone Dashboard: It runs completely in the browser via CDN (dashboard.html)—no npm install needed!
+It’s always fun looking back at older projects and giving them a fresh coat of paint. 🎨
+Check out the code here: 🔗 https://lnkd.in/gnTjm4ag
+hashtag#ReactJS hashtag#JavaScript hashtag#FrontendDevelopment hashtag#WebDev hashtag#UIUX hashtag#CodingJourney hashtag#DeveloperLife
+
+View image
+
+View image
+Activate to view larger image,
+likelove
+5
+Takia Yasmin and 4 others
+
+Like
+
+Comment
+
+Repost
+
+Send
+103 impressions
+View analytics
+Feed post number 4
+View Rakib Hassan Dipu’s open to work graphic link
+Rakib Hassan Dipu
+ • You
+Student at University of Frontier Technology, Bangladesh
+3d • Edited •  
+
+🚀 Revisiting my old DBMS Project: Amazon Bangladesh IMS!
+Recently, I looked back at my 1st-year Database Management System (DBMS) course project from 2024. Seeing my old code brought back a lot of memories, so I decided to roll up my sleeves, refactor the codebase, and give it a complete UI/UX overhaul! 🛠️
+✨ What I improved & fixed: 🔹 UI Revamp: Designed a clean, Amazon-inspired dark/orange theme with interactive stat cards, product grids, and responsive layouts. 🔹 Bug Fixes & Refactoring: Cleaned up the old PHP backend, removed messy inline CSS, and fixed several bugs to make the system robust. 🔹 Static Live Demo: Built a pure HTML/CSS/JS static version with in-memory mock data (using localStorage) so anyone can test the system without needing a local server!
+🔑 Key Features: ✅ Role-based access (Admin & Customer). ✅ Full CRUD operations for Customers, Suppliers, Warehouses, and Categories. ✅ Real-time inventory deduction & low-stock alerts.
+It’s amazing to see how much my coding standards have improved since I first wrote this. Continuous learning is the best part of being a developer! 💡
+ 💻 GitHub Repository: https://lnkd.in/g7aakzHi 
+
+
+Feel free to check it out and share your feedback! 👇
+hashtag#WebDevelopment hashtag#DBMS hashtag#InventoryManagement hashtag#ContinuousImprovement hashtag#SoftwareEngineering hashtag#Projects hashtag#Portfolio
+
+View image
+
+View image
+
+View image
+
+View image
+Activate to view larger image,
+likelovecelebrate
+7
+Md. Atikur Rahman Atik and 6 others
+
+Like
+
+Comment
+
+Repost
+
+Send
+289 impressions
+View analytics
+Feed post number 5
+View Rakib Hassan Dipu’s open to work graphic link
+Rakib Hassan Dipu
+ • You
+Student at University of Frontier Technology, Bangladesh
+1w • Edited •  
+
+🚀 Excited to share my latest Edge AI & IoT project: Device-Free Indoor Human Localization & Digital Twin using Wi-Fi Channel State Information (CSI)! 📡🧍‍♂️
+Cameras are invasive to privacy, and wearable sensors are cumbersome. What if standard Wi-Fi signals could "see" through walls and track human movement in real-time?
+In this project, I built an end-to-end, camera-free spatial intelligence system using an ESP32-S3 microcontroller and Machine Learning:
+🔹 How it Works:
+1️⃣ RF Sensing: The ESP32-S3 extracts raw 56-subcarrier OFDM CSI matrices (amplitudes & phases) at ~100 Hz from 802.11n Wi-Fi frames.
+2️⃣ DSP Pipeline: Phase sanitization (linear detrending for CFO/PDD removal), Hampel filtering for outlier rejection, and Butterworth bandpass filtering (0.3–8.0 Hz) to isolate micro-Doppler human gait perturbations.
+3️⃣ Feature Extraction: Time-domain statistics, Doppler spectral energy & entropy, and spatial subcarrier cross-correlation profiles.
+4️⃣ AI & Positioning: Machine Learning models (Random Forest & Regressors) for presence detection, room zone classification, and continuous (X,Y) coordinate tracking.
+5️⃣ Digital Twin Dashboard: A real-time 2D Canvas web interface powered by FastAPI & WebSockets, implementing a 2D Kalman Filter for smooth trajectory rendering and live subcarrier spectrum visualization.
+💡 Key Advantages:
+✅ 100% Privacy-Preserving (Zero cameras or mics)
+✅ Device-Free (No tags, wearables, or smartphones needed on the subject)
+✅ Ultra Low-Cost & Edge-Deployable (ESP32-S3)
+Looking forward to taking this further into multi-person tracking and respiratory vital sign monitoring! 
+🔗 GitHub Repository: https://lnkd.in/gDKzYpQp
+
+
+hashtag#IoT hashtag#EmbeddedAI hashtag#MachineLearning hashtag#WiFiCSI hashtag#EdgeAI hashtag#ESP32 hashtag#ComputerScience hashtag#DigitalTwin hashtag#FastAPI hashtag#Robotics hashtag#SignalProcessing hashtag#IndoorLocalization
+Activate to view larger image,
+View image
+
+See content credentials
+Activate to view larger image,
+likelovecelebrate
+31
+Sajid Rahi and 30 others
+3 comments
+
+Like
+
+Comment
+
+Repost
+
+Send
+1,699 impressions
+View analytics
+Feed post number 6
+View Rakib Hassan Dipu’s open to work graphic link
+Rakib Hassan Dipu
+ • You
+Student at University of Frontier Technology, Bangladesh
+1w •  
+
+ESP32-S3 CAM: Problems I Faced While Learning Embedded & IoT
+When I started working with the ESP32-S3 CAM, I thought the hardest part would be writing code.
+I was wrong. 😅
+While working on IoT and Embedded projects, I learned that coding is only one part of embedded development.
+Here are some problems I personally faced and what helped me solve them:
+🔹 PSRAM & Camera Errors
+Camera applications need more memory. I faced PSRAM detection and camera initialization issues.
+What helped:
+• Correct board selection
+• PSRAM settings
+• Partition scheme
+• Frame buffer configuration
+• Checking camera pin mapping
+🔹 GPIO Conflicts
+The camera already uses several GPIOs, so not every pin is available for other hardware.
+Lesson: Check the complete pinout and create a GPIO map before connecting anything.
+🔹 Missing Configuration Files
+I also faced issues with camera/board configuration files.
+Instead of blindly copying code, I learned to understand:
+Board → Camera → Pin Mapping → Configuration → Code
+🔹 I2C Communication Errors
+Sometimes the code compiles perfectly, but the device does not respond.
+My checklist:
+Power → GND → SDA → SCL → Address → GPIO
+An I2C Scanner is extremely useful here.
+🔹 Upload & COM Port Problems
+I faced upload timeouts, COM port issues, boot mode problems and reset-related issues.
+Things I check:
+• Correct COM port
+• Correct board
+• USB connection
+• Boot/Reset mode
+• Upload settings
+🔹 Random Resets & Instability
+When Wi-Fi, camera processing and multiple peripherals run together, memory, power and processing load become important.
+🔹 Library Compatibility
+Different library and ESP32 core versions can behave differently.
+I learned to check the library version, board package, API/class names and official examples instead of blindly copying old tutorials.
+🔹 Everything Works Separately, But Fails Together 😅
+This is probably the most frustrating one.
+Usually the cause is:
+GPIO conflict + memory + power + timing + communication
+So my workflow became:
+Test → Debug → Integrate → Test Again
+Not:
+Connect Everything → Upload → Pray 😂
+🛠️ Tools That Helped Me
+Arduino IDE for coding, board configuration and uploading.
+ESP32 Board Package for proper ESP32-S3 support.
+Serial Monitor for logs and runtime errors.
+Serial Plotter for real-time signal visualization.
+I2C Scanner for checking communication.
+Datasheets & Pinout Documentation for understanding hardware limitations.
+Library Examples for testing before modifying code.
+My Biggest Lesson
+When something doesn't work, I now check:
+Hardware → Power → GPIO → Communication → Board Settings → Library → Code
+ESP32-S3 CAM has taught me that embedded development is not just about programming.
+It's about understanding how hardware, firmware, memory, communication and power work together.
+Still learning. Still debugging. Still building. 🚀
+hashtag#ESP32 hashtag#ESP32S3 hashtag#ESP32CAM hashtag#IoT hashtag#EmbeddedSystems hashtag#EdgeAI hashtag#Arduino hashtag#Electronics hashtag#EmbeddedEngineering hashtag#IoTDevelopment hashtag#Microcontrollers hashtag#TechLearning
+Activate to view larger image,
+graphical user interface, website
+
+See content credentials
+Activate to view larger image,
+like
+10
+Syed Mashiur Rahman and 9 others
+
+Like
+
+Comment
+
+Repost
+
+Send
+314 impressions
+View analytics
+Feed post number 7
+View Rakib Hassan Dipu’s open to work graphic link
+Rakib Hassan Dipu
+ • You
+Student at University of Frontier Technology, Bangladesh
+2w • Edited •  
+
+Being the Deputy Organizing Secretary of UFTB Robotics Club and the Techathon Segment Coordinator at RoboFusion 1.0 has been a truly rewarding experience. 🤖
+From planning and coordinating the Techathon segment to managing participants, handling last-minute challenges, and keeping everything on track, this experience taught me a lot about teamwork, leadership, and event management.
+Alongside coordinating the Techathon segment, I was also part of the Sponsorship Team, which gave me the opportunity to work on another important side of event management and understand how much effort goes into making a large event happen successfully.
+Seeing the participants actively engage with the challenges and watching everything come together on the event day made all the effort worthwhile. 🚀
+A special thanks to Md Kamruzzaman Tipu Vai, one of the judges of the Techathon, for sharing his valuable insights and guidance on IoT throughout the event. His technical perspective and suggestions were really helpful for us.
+And of course, a huge thanks to my amazing team and everyone at UFTB Robotics Club who worked together behind the scenes to make RoboFusion 1.0 a success. ❤️
+Small responsibilities, big lessons. Grateful for the experience, the people, and everything I learned along the way. 🤖
+hashtag#RoboFusion1_0 hashtag#Techathon hashtag#UFTBRoboticsClub hashtag#Leadership hashtag#EventManagement hashtag#Sponsorship hashtag#Teamwork hashtag#IoT hashtag#Robotics hashtag#LearningByDoing
+
+View image
+
+View image
+Activate to view larger image,
+lovelikesupport
+21
+Sajid Rahi and 20 others
+1 comment
+
+Like
+
+Comment
+
+Repost
+
+Send
+446 impressions
+View analytics
+Feed post number 8
+Rakib’s profile photo
+Rakib Hassan Dipu reposted this
+
+
+UFTB Robotics Club
+118 followers
+1mo •  
+অত্যন্ত গর্ব ও আনন্দের সাথে জানাচ্ছি যে ডাক, টেলিযোগাযোগ ও তথ্যপ্রযুক্তি মন্ত্রণালয়ের মাননীয় মন্ত্রী জনাব ফকির মাহবুব আনাম, এমপি, মহোদয়ের সাথে সৌজন্যে সাক্ষাৎ করেছেন ইউনিভার্সিটি অব ফ্রন্টিয়ার টেকনোলজি, বাংলাদেশ (ইউএফটিবি) এর মাননীয় উপাচার্য প্রফেসর ড. মোহাম্মদ আবু ইউসুফ স্যার, সেই সাক্ষাতে মাননীয় মন্ত্রী ROBOFUSION 1.0-এ Chief Guest হিসেবে উপস্থিত থাকার সদয় সম্মতি প্রদান করেছেন।
+
+তাঁর মূল্যবান সময়, উৎসাহ এবং প্রযুক্তি ও উদ্ভাবনমুখী এই আয়োজনের প্রতি সমর্থনের জন্য আমরা আন্তরিকভাবে কৃতজ্ঞ।
+
+একইসাথে, আমরা আমাদের মাননীয় উপাচার্য প্রফেসর ড. মোহাম্মদ আবু ইউসুফ স্যারকে আন্তরিক ধন্যবাদ ও কৃতজ্ঞতা জানাই, যার দূরদর্শী নেতৃত্ব, আন্তরিক উদ্যোগ এবং অবিচ্ছিন্ন সহযোগিতার মাধ্যমে UFTB-এর প্রথম জাতীয় পর্যায়ের Robotics & Technology Festival আয়োজনের এই উদ্যোগ বাস্তবে রূপ নিচ্ছে।
+
+এছাড়াও, সবার অবগতির জন্য জানানো যাচ্ছে যে RoboFusion 1.0 -এর নতুন ইভেন্ট তারিখ নির্ধারণ করা হয়েছে ০৮ আগস্ট ২০২৬।
+
+ROBOFUSION 1.0 শুধু একটি আয়োজন নয়— এটি উদ্ভাবন, প্রযুক্তি এবং ভবিষ্যৎ নির্মাণের একটি নতুন অধ্যায়ের সূচনা।
+
+📅 New Event Date : 8th August 2026
+📍 Location: Kaliakair Hi-Tech Park, Gazipur
+
+— ROBOFUSION 1.0 Management Team
+UFTB Robotics Club 
+University of Frontier Technology, Bangladesh - UFTB 
+
+hashtag#ROBOFUSION10 hashtag#UFTBRoboticsClub hashtag#ChiefGuest hashtag#Innovation hashtag#Technology hashtag#NewEventDate
+…more
+
+Show translation
+Activate to view larger image,
+View image
+Activate to view larger image,
+lovelike
+15
+Md. Sifat Al Hojaifa and 14 others
+1 comment
+5 reposts
+
+Like
+
+Comment
+
+Repost
+
+Send
+Feed post number 9
+View Rakib Hassan Dipu’s open to work graphic link
+Rakib Hassan Dipu
+ • You
+Student at University of Frontier Technology, Bangladesh
+2mo •  
+
+hashtag#ROBOFUSION1 hashtag#UFTBRoboticsClub hashtag#NationalRoboticsFestival hashtag#LineFollowingRobot hashtag#RoboSoccer hashtag#Techathon hashtag#ProjectShowcase hashtag#BangladeshTech hashtag#InnovateCreateAutomate
+
+UFTB Robotics Club
+118 followers
+2mo •  
+🚀 THE WAIT IS OVER — RoboFusion 1.0 IS HERE! 🤖🔥
+
+The stage is set. The bots are ready. The ultimate robotics battleground awaits!
+
+The UFTB Robotics Club, in collaboration with the University of Frontier Technology, Bangladesh, proudly presents ROBOFUSION 1.0 — A National Robotics Festival.
+
+Compete, innovate, and fight for glory with a BDT 150,000+ Prize Pool across 5 exciting segments!
+
+🏆 Rewards Include:
+💰 Prize Pool: BDT 150,000+
+🎁 Exclusive Gift Hampers
+📜 Official Certificates for Participants
+
+🔥 Competition Segments:
+⚡ Line Following Robot (LFR)
+⚽ Robo Soccer
+🛥️ Boat Racing
+💡 Project Showcasing
+💻 Techathon
+
+📅 Date: 18 July 2026 (Saturday)
+🕘 Time: 9:00 AM onwards
+📍 Venue: Kaliakair Hi-Tech Park, Kaliakair, Gazipur
+🗺️Google maps: https://lnkd.in/gZQqnCiF
+
+📝 Registration is now OPEN!
+
+📩 Stay Connected:
+📧 Email: bdurc@uftb.ac.bd
+
+University of Frontier Technology, Bangladesh - UFTB 
+See you at the biggest robotics showdown! 🚀🔥
+
+hashtag#ROBOFUSION1 hashtag#UFTBRoboticsClub hashtag#NationalRoboticsFestival hashtag#LineFollowingRobot hashtag#RoboSoccer hashtag#Techathon hashtag#ProjectShowcase hashtag#BangladeshTech hashtag#InnovateCreateAutomate
+…more
+Activate to view larger image,
+View image
+Activate to view larger image,
+likelove
+10
+Md. Akhtarujjaman Siddiquee and 9 others
+
+Like
+
+Comment
+
+Repost
+
+Send
+107 impressions
+View analytics
+Feed post number 10
+View Rakib Hassan Dipu’s open to work graphic link
+Rakib Hassan Dipu
+ • You
+Student at University of Frontier Technology, Bangladesh
+4mo •  
+
+I’m happy to share that our research paper titled “RTOS-Based Intelligent Railway Level Crossing System Using ESP32-S3” has been accepted for oral presentation at ECCT 2026.
+This marks my second research work, and both have been completed under the guidance of my respected mentor, Saurav Chandra Das Sir. I am truly grateful for his continuous support, guidance, and motivation throughout this journey.
+This work focuses on applying RTOS-based scheduling and FSM-driven control to improve reliability and response time in railway level crossing systems.
+Looking forward to presenting our work and gaining more experience in the research field.
+hashtag#Research hashtag#RTOS hashtag#EmbeddedSystems hashtag#ESP32 hashtag#IoT hashtag#Engineering hashtag#ECCT2026
+Activate to view larger image,
+View image
+Activate to view larger image,
+lovelikecelebrate
+39
+4 comments
+
+Like
+
+Comment
+
+Repost
+
+Send
+1,186 impressions
+View analytics
+Feed post number 11
+View Rakib Hassan Dipu’s open to work graphic link
+Rakib Hassan Dipu
+ • You
+Student at University of Frontier Technology, Bangladesh
+4mo •  
+
+I’m happy to share that I have successfully completed the course “Introduction to Qualitative Research in Public Health: An Overview” on April 6, 2026.
+This learning experience helped me gain valuable insights into qualitative research methods and their applications in public health. It has strengthened my understanding of how research can be used to address real-world health challenges and improve decision-making.
+Grateful to BIIHR for organizing this informative session and providing such a meaningful learning opportunity.
+Looking forward to applying these insights in my academic and professional journey.
+hashtag#BIIHR hashtag#ProfessionalDevelopment hashtag#PublicHealth hashtag#QualitativeResearch hashtag#LearningJourney
+Your document has finished loading
+lovelikecelebrate
+33
+
+Like
+
+Comment
+
+Repost
+
+Send
+338 impressions
+View analytics
+Feed post number 12
+Rakib’s profile photo
+Rakib Hassan Dipu reposted this
+
+View Md Kamruzzaman Tipu’s  graphic link
+Md Kamruzzaman Tipu
+   • 1st
+Senior IoT Engineer at Suffix IT Limited
+6mo •  
+ইদানিং সব জায়গায় একটাই আলোচনা—"AI বা চ্যাটজিপিটি (ChatGPT) কি আমাদের চাকরি খেয়ে ফেলবে?" সফটওয়্যার ইন্ডাস্ট্রিতে হয়তো কিছুটা টেনশন আছে, কিন্তু আমরা যারা Embedded Systems বা IoT নিয়ে কাজ করি, আমাদের জন্য বিষয়টা উল্টো। আমরা আসলে একটা "সেফ জোনে" আছি। কেন জানেন?
+সহজ করে বুঝিয়ে বলি:
+১. AI-এর হাত নেই, মাল্টিমিটারও নেই: AI কয়েক সেকেন্ডের মধ্যে চমৎকার কোড লিখে দিতে পারে, এটা সত্য। কিন্তু ফিজিক্যাল দুনিয়ায় তার কোনো অস্তিত্ব নেই। আপনার সার্কিটে কেন ৩.৩ ভোল্ট (3.3V) এর জায়গায় ভোল্টেজ ড্রপ করছে, বা কোনো তার লুজ কানেকশন হয়ে আছে কি না—সেটা AI চেক করতে পারবে না। ওটা চেক করার জন্য আপনাকেই মাল্টিমিটার বা অসিলোস্কোপ হাতে নিতে হবে।
+২. ওয়েব বনাম হার্ডওয়্যার: ওয়েব ডেভেলপমেন্টে যদি AI ভুল কোড দেয়, তাহলে হয়তো ওয়েবসাইট একটু স্লো কাজ করবে বা এরর দেখাবে। একটা রিফ্রেশ দিলেই অনেক সময় ঠিক হয়ে যায়। কিন্তু আমাদের কাজে? যদি AI ভুল পিন কনফিগার করে দেয়, তাহলে আপনার দামী IC বা সেন্সর পুড়ে ছাই হয়ে যেতে পারে। তাই হার্ডওয়্যারের কাজে অন্ধভাবে AI-এর ওপর ভরসা করা যায় না, এখানে হিউম্যান টাচ বা আপনার নলেজটাই আসল।
+৩. বাস্তব অভিজ্ঞতা (Real World Experience): আমি যখন কোনো ইন্ডাস্ট্রিয়াল প্রজেক্ট করি (যেমন ফ্যাক্টরির অটোমেশন), তখন ক্লায়েন্ট কোড দেখে না, তারা চায় সিস্টেমটা যেন ১০০% ঠিকঠাক চলে। নয়েজ (Noise), ইন্টারফিয়ারেন্স বা হিট ইস্যু—এগুলো হ্যান্ডেল করার ক্ষমতা AI-এর নেই, এটা একজন ইঞ্জিনিয়ারেরই থাকে।
+তাহলে কি আমরা AI ব্যবহার করবো না? অবশ্যই করবো! আমি নিজেও প্রতিদিন AI টুলস ব্যবহার করি কাজ ফাস্ট করার জন্য। কিন্তু মনে রাখবেন, AI হচ্ছে আপনার অ্যাসিস্ট্যান্ট বা হেল্পার, সে আপনার বস না।
+তাই যারা IoT Bhai এর সাথে শিখছেন বা এই ফিল্ডে ক্যারিয়ার গড়তে চান, তাদের বলছি—ঘাবড়াবেন না। শুধু কোড মুখস্থ না করে "সিস্টেম" বুঝুন। হার্ডওয়্যার এবং সফটওয়্যারের এই কানেকশন যে বুঝবে, তার ডিমান্ড ফিউচারে কমবে না, বরং বাড়বে।
+কাজের প্রতি ফোকাস রাখুন, ফিজিক্যাল দুনিয়া চ্যাটবট দিয়ে চলে না! 
+hashtag#IoT hashtag#EmbeddedSystems hashtag#IoTBhai hashtag#EngineeringLife hashtag#CareerAdvice hashtag#Bangladesh hashtag#Automation hashtag#TechTalk
+…more
+
+Show translation
+Activate to view larger image,
+View image
+
+See content credentials
+Activate to view larger image,
+likelovecelebrate
+66
+1 comment
+1 repost
+
+love
+Love
+
+Comment
+
+Repost
+
+Send
+Feed post number 13
+View Rakib Hassan Dipu’s open to work graphic link
+Rakib Hassan Dipu
+ • You
+Student at University of Frontier Technology, Bangladesh
+6mo •  
+
+Proud to present my Capstone Project: NirmalNode
+In many small industrial areas of Bangladesh, air is monitored but rarely purified.
+ This project proposes a localized smart air purification system that combines IoT sensing, AI prediction, and multi-stage filtration to protect worker health.
+A small step toward cleaner industrial environments.
+03/02/26
+hashtag#AirPollution hashtag#IoT hashtag#ESP32 hashtag#Sustainability
+Your document has finished loading
+lovelikecelebrate
+13
+
+Like
+
+Comment
+
+Repost
+
+Send
+303 impressions
+View analytics
+Feed post number 14
+View Rakib Hassan Dipu’s open to work graphic link
+Rakib Hassan Dipu
+ • You
+Student at University of Frontier Technology, Bangladesh
+6mo •  
+
+Successfully completed the Online Human Rights Orientation Session (2.15 hours) organized by the National Human Rights Commission, Bangladesh, with support from UNDP.
+
+An insightful and engaging session that strengthened my understanding of human rights and the crucial role of human rights defenders. Proud to be welcomed into the National Human Rights Defenders Network and motivated to apply these learnings moving forward.
+Learning, responsibility, and impact—onwards! 🌍
+
+hashtag#HumanRights hashtag#UNDP hashtag#HumanRightsDefenders hashtag#LifelongLearning hashtag#SocialImpact
+Your document has finished loading
+lovelike
+10
+
+Like
+
+Comment
+
+Repost
+
+Send
+190 impressions
+View analytics
+Feed post number 15
+View Rakib Hassan Dipu’s open to work graphic link
+Rakib Hassan Dipu
+ • You
+Student at University of Frontier Technology, Bangladesh
+9mo • Edited •  
+
+Alhamdulillah!!!
+ Excited to share that our research paper has been accepted for presentation at the 4th IEEE International Conference on Robotics, Automation, Artificial Intelligence, and Internet-of-Things (RAAICON 2025), organized by the IEEE Bangladesh Section.
+Truly proud of this achievement, as it marks my first international IEEE conference paper acceptance — a meaningful milestone in my research journey!
+Heartfelt thanks to my co-authors and mentors for their continuous support, collaboration, and guidance throughout this project. Looking forward to presenting our work and seeing it published in IEEE Xplore soon! 🙏
+Accepted Paper:Lightweight IoT-Driven Panic Attack Detection and Caregiver Alert System for Autism Spectrum Disorder
+hashtag#RAAICON2025 hashtag#IEEEBangladeshSection
+Activate to view larger image,
+text
+Activate to view larger image,
+lovelikecelebrate
+48
+13 comments
+1 repost
+
+Like
+
+Comment
+
+Repost
+
+Send
+1,036 impressions
+View analytics
+Feed post number 16
+View Rakib Hassan Dipu’s open to work graphic link
+Rakib Hassan Dipu
+ • You
+Student at University of Frontier Technology, Bangladesh
+10mo •  
+
+I’m thrilled to share that I’ve successfully completed the “PCB Designing Workshop” organized by IEEE Robotics and Automation Society – IUT Student Branch, presented by Cybernetics.
+Throughout October 2–5, 2025, I explored how to transform circuit ideas into professional-grade PCB layouts — from schematic design to routing and final board generation.
+The highlight was the PCB Design Contest, where I applied what I learned to create a functional circuit design under real-world constraints. It was a great hands-on experience that truly tested both creativity and technical precision.
+This workshop has strengthened my foundation in electronics design, IoT hardware integration, and circuit implementation — skills I’m excited to keep building on!
+Huge thanks to the IEEE RAS IUT SBC team and our amazing mentors for arranging such a practical and inspiring event! 🙌
+hashtag#PCBDesign hashtag#IEEE hashtag#Electronics hashtag#IoT hashtag#HardwareEngineering hashtag#Cybernetics hashtag#LearningByDoing hashtag#EngineeringJourney hashtag#SkillDevelopment
+Your document has finished loading
+lovecelebratelike
+18
+
+Like
+
+Comment
+
+Repost
+
+Send
+349 impressions
+View analytics
+Feed post number 17
+View Rakib Hassan Dipu’s open to work graphic link
+Rakib Hassan Dipu
+ • You
+Student at University of Frontier Technology, Bangladesh
+10mo •  
+
+Lately, I’ve been spending time learning and working on PCB design projects — exploring schematic creation, routing, and layout optimization on my own.
+ I didn’t get much formal guidance or classes on these topics, so I’m trying to understand everything through self-study, trial and error, and lots of practice.
+It’s not easy, but every small progress feels rewarding.
+ Each design teaches me something new about real-world electronics, power management, and design precision.
+Still a long way to go — but definitely moving forward 💪
+hashtag#PCBDesign hashtag#ElectronicsEngineering hashtag#LearningByDoing hashtag#HardwareDesign hashtag#EDA hashtag#SkillDevelopment hashtag#EngineeringJourney
+
+View image
+
+View image
+Activate to view larger image,
+lovelikecelebrate
+28
+1 comment
+
+Like
+
+Comment
+
+Repost
+
+Send
+483 impressions
+View analytics
+Feed post number 18
+View Rakib Hassan Dipu’s open to work graphic link
+Rakib Hassan Dipu
+ • You
+Student at University of Frontier Technology, Bangladesh
+10mo •  
+
+I’m excited to share that I have successfully participated in the “SolidWorks Basics for Robotics – 3D Mechanical Design & Modeling Workshop”, organized by the UFTB Robotics Club from October 2–5, 2025.
+This workshop helped me build a solid foundation in 3D mechanical design and modeling using SolidWorks, focusing on its applications in robotics design and development.
+Grateful to the organizers for this insightful and practical learning experience.
+ hashtag#SolidWorks hashtag#Robotics hashtag#3DModeling hashtag#MechanicalDesign hashtag#UFTBRobotics hashtag#LearningJourney hashtag#SkillDevelopment
+Activate to view larger image,
+View image
+Activate to view larger image,
+lovelike
+26
+
+Like
+
+Comment
+
+Repost
+
+Send
+496 impressions
+View analytics
+Feed post number 19
+View Rakib Hassan Dipu’s open to work graphic link
+Rakib Hassan Dipu
+ • You
+Student at University of Frontier Technology, Bangladesh
+10mo •  
+
+I’m happy to share that I’ve successfully completed the “Job Ready: Advanced” course .
+This course helped me strengthen key employability skills — including communication, teamwork, adaptability, and professional readiness — which are essential for excelling in today’s workplace.
+I’m grateful for the opportunity to keep improving myself and moving closer to a successful career path.
+hashtag#JobReady hashtag#ProfessionalDevelopment hashtag#CareerSkills hashtag#P2E hashtag#LearningJourney hashtag#Bangladesh
+Activate to view larger image,
+View image
+Activate to view larger image,
+lovelikecelebrate
+14
+
+Like
+
+Comment
+
+Repost
+
+Send
+263 impressions
+View analytics
+Feed post number 20
+View Rakib Hassan Dipu’s open to work graphic link
+Rakib Hassan Dipu
+ • You
+Student at University of Frontier Technology, Bangladesh
+10mo •  
+
+I am pleased to share that I have successfully completed the “Workplace Communication Essentials” course offered by Passport to Earning Bangladesh on October 4, 2025.
+This course has enhanced my ability to communicate effectively in professional environments, fostering collaboration, clarity, and confidence in workplace interactions.
+I look forward to applying these communication strategies to contribute more effectively in future organizational settings.
+hashtag#ProfessionalDevelopment hashtag#WorkplaceCommunication hashtag#ContinuousLearning hashtag#PassportToEarning hashtag#CareerGrowth
+Activate to view larger image,
+View image
+Activate to view larger image,
+lovelikecelebrate
+12
+1 comment
+
+Like
+
+Comment
+
+Repost
+
+Send
+255 impressions
+View analytics
+People you may know
+From your school
+
+Suvro Kumar Das
+Suvro Kumar Das
+AI/LLM Engineer | Agentic AI Systems | Competitive Programmer
+
+Connect
+Noor Tarek
+Noor Tarek
+Cyber Security Engineering Student at UFTB | Linux & Networking Learner | Aspiring Cybersecurity Professional
+
+Connect
+Rakibul Hasan Siam
+Rakibul Hasan Siam
+Data Science & Engineering Student | Aspiring Data Analyst
+
+Connect
+Tahsin Ahammad
+Tahsin Ahammad
+Student at University of Frontier Technology, Bangladesh
+
+Connect
+Sabiha Akter
+Sabiha Akter
+--
+
+Connect
+
+Show more
+About
+Accessibility
+Help Center
+
+Privacy & Terms
+Ad Choices
+Advertising
+
+Business Services
+Get the LinkedIn app
+More
+ LinkedIn Corporation © 2026
+Rakib Hassan DipuStatus is online
+MessagingYou are on the messaging overlay. Press enter to open the list of conversations.
+
+Compose message
+You are on the messaging overlay. Press enter to open the list of conversations.
+
+
+

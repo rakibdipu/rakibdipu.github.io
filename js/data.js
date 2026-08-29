@@ -48,7 +48,7 @@ const portfolioData = {
   // IMPACT & EXPERIENCE STATS (Counters)
   // ---------------------------------------------------------------------------
   stats: [
-    { label: "Completed Projects", value: "15+", icon: "code" },
+    { label: "Completed Projects", value: "18+", icon: "code" },
     { label: "Research Publications", value: "3", icon: "book-open" },
     { label: "NCTF Youth Members Led", value: "40K+", icon: "users" },
     { label: "Academic GPA (HSC & SSC)", value: "5.00", icon: "award" }
@@ -455,13 +455,32 @@ const portfolioData = {
       github: "https://github.com/rakibdipu/Opportunity-Pro",
       demo: "",
       imageGradient: "from-violet-600 via-purple-700 to-indigo-900",
-      icon: "git-commit",
+      icon: "sparkles",
       summary: "A global portal that aggregates upcoming Internships, Research Assistant (RA) positions, and fully funded Masters & PhD scholarships, powered by a 3-in-1 Gemini AI suite for automated matching and application support.",
       fullDescription: `Opportunity Pro helps students and researchers worldwide discover and apply for fully funded academic and career opportunities.\n      \n      Key Features:\n      • Automated Aggregation: Scrapes and curates live internship, RA, and scholarship postings from global universities and research institutions.\n      • 3-in-1 Gemini AI Suite: (1) AI Opportunity Matcher — ranks listings by profile fit, (2) Cover Letter Generator — produces tailored application letters, (3) SOP Reviewer — provides detailed feedback on research statements.\n      • Clean Web Interface: Intuitive filtering by field, country, deadline, and funding type.`,
       highlights: [
         "Automated global opportunity discovery and curation",
         "AI-powered application letter and SOP generation via Gemini",
         "Profile-based opportunity ranking and matching engine"
+      ]
+    },
+    {
+      id: "scholarship-tracker-pro",
+      title: "Scholarship Tracker Pro",
+      subtitle: "Global Academic Funding & Opportunity Discovery Platform",
+      category: "web",
+      tags: ["JavaScript", "Web App", "Scholarship", "Database", "Tracker"],
+      featured: false,
+      github: "https://github.com/rakibdipu/scholarship-tracker-pro",
+      demo: "",
+      imageGradient: "from-sky-500 via-blue-600 to-indigo-800",
+      icon: "graduation-cap",
+      summary: "A comprehensive scholarship and academic funding tracker that helps students discover, bookmark, and monitor global scholarship deadlines, eligibility, and application stages.",
+      fullDescription: `Scholarship Tracker Pro is a purpose-built tool for students navigating the complex landscape of international academic funding.\n      \n      Features:\n      • Curated Database: Tracks hundreds of global scholarships with fields for country, degree level, funding type, and deadline.\n      • Application Pipeline: Personal Kanban-style tracker (Discovered → Applying → Submitted → Result) for each scholarship.\n      • Deadline Reminders: Automatic date-based alerts to prevent missing critical application windows.\n      • Filter & Search: Multi-faceted filtering by country, subject area, degree, and funding amount.`,
+      highlights: [
+        "Curated global scholarship and funding database",
+        "Kanban-style personal application pipeline tracker",
+        "Deadline alerts and eligibility matching"
       ]
     }
   ],
