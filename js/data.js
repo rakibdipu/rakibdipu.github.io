@@ -380,7 +380,7 @@ const portfolioData = {
       category: "ai",
       tags: ["Machine Learning", "IoT Healthcare", "Differential Pressure", "Telehealth", "ImpactX"],
       featured: false,
-      github: "https://github.com/rakibdipu",
+      github: "https://github.com/rakibdipu/spirometer_Github",
       demo: "",
       imageGradient: "from-cyan-500 via-teal-600 to-blue-800",
       icon: "activity",
@@ -443,6 +443,25 @@ const portfolioData = {
         "Fail-safe dual-channel telemetry (MQTT + GSM/SMS fallback)",
         "Instant GPS coordinate dispatch with Google Maps link",
         "Optimized deep sleep power architecture"
+      ]
+    },
+    {
+      id: "opportunity-pro-ai-suite",
+      title: "Opportunity Pro — Global AI Scholarship & RA Portal",
+      subtitle: "3-in-1 Gemini AI Suite for Internships, RA Positions & Funded PhDs",
+      category: "ai",
+      tags: ["Python", "Gemini AI", "Automation", "Flask", "Streamlit", "Web Scraping"],
+      featured: false,
+      github: "https://github.com/rakibdipu/Opportunity-Pro",
+      demo: "",
+      imageGradient: "from-violet-600 via-purple-700 to-indigo-900",
+      icon: "git-commit",
+      summary: "A global portal that aggregates upcoming Internships, Research Assistant (RA) positions, and fully funded Masters & PhD scholarships, powered by a 3-in-1 Gemini AI suite for automated matching and application support.",
+      fullDescription: `Opportunity Pro helps students and researchers worldwide discover and apply for fully funded academic and career opportunities.\n      \n      Key Features:\n      • Automated Aggregation: Scrapes and curates live internship, RA, and scholarship postings from global universities and research institutions.\n      • 3-in-1 Gemini AI Suite: (1) AI Opportunity Matcher — ranks listings by profile fit, (2) Cover Letter Generator — produces tailored application letters, (3) SOP Reviewer — provides detailed feedback on research statements.\n      • Clean Web Interface: Intuitive filtering by field, country, deadline, and funding type.`,
+      highlights: [
+        "Automated global opportunity discovery and curation",
+        "AI-powered application letter and SOP generation via Gemini",
+        "Profile-based opportunity ranking and matching engine"
       ]
     }
   ],
