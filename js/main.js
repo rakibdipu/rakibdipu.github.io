@@ -446,6 +446,8 @@ function initNavigation() {
   const mobileToggle = document.getElementById('mobile-toggle');
   const navMenu = document.getElementById('nav-menu');
   const navLinks = document.querySelectorAll('.nav-tab-link');
+  const quickPills = document.querySelectorAll('.quick-nav-pill');
+  const quickNavTrack = document.querySelector('.mobile-quick-nav-track');
 
   if (mobileToggle && navMenu) {
     mobileToggle.addEventListener('click', () => {
@@ -469,25 +471,45 @@ function initNavigation() {
     });
   }
 
+  // Quick nav pills click handler
+  quickPills.forEach(pill => {
+    pill.addEventListener('click', () => {
+      quickPills.forEach(p => p.classList.remove('active'));
+      pill.classList.add('active');
+      pill.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
+    });
+  });
+
+  // ScrollSpy with auto-centering on mobile quick nav
   window.addEventListener('scroll', () => {
     const sections = document.querySelectorAll('section[id]');
     const scrollY = window.pageYOffset;
 
     sections.forEach(sec => {
       const sectionHeight = sec.offsetHeight;
-      const sectionTop = sec.offsetTop - 120;
+      const sectionTop = sec.offsetTop - 140;
       const sectionId = sec.getAttribute('id');
-      const link = document.querySelector(`.nav-tab-link[href*="${sectionId}"]`);
 
-      if (link) {
-        if (scrollY > sectionTop && scrollY <= sectionTop + sectionHeight) {
+      if (scrollY > sectionTop && scrollY <= sectionTop + sectionHeight) {
+        // Desktop nav
+        const link = document.querySelector(`.nav-tab-link[href*="${sectionId}"]`);
+        if (link) {
+          navLinks.forEach(l => l.classList.remove('active'));
           link.classList.add('active');
-        } else {
-          link.classList.remove('active');
+        }
+
+        // Mobile Quick Nav
+        const pill = document.querySelector(`.quick-nav-pill[data-target="${sectionId}"]`);
+        if (pill && !pill.classList.contains('active')) {
+          quickPills.forEach(p => p.classList.remove('active'));
+          pill.classList.add('active');
+          if (quickNavTrack) {
+            pill.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
+          }
         }
       }
     });
-  });
+  }, { passive: true });
 }
 
 /* ==========================================================================

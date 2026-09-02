@@ -380,6 +380,73 @@
       justify-content: center;
     }
 
+    /* Mobile Quick Navigation Strip (Horizontal Swipeable Pills) */
+    .mobile-quick-nav {
+      display: none;
+      width: 100%;
+      background: rgba(17, 18, 21, 0.98);
+      border-top: 1px solid rgba(255, 255, 255, 0.05);
+      border-bottom: 1px solid var(--border-color);
+      overflow: hidden;
+      backdrop-filter: blur(12px);
+    }
+
+    .mobile-quick-nav-track {
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.5rem 0.85rem 0.6rem;
+      overflow-x: auto;
+      white-space: nowrap;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+      scroll-behavior: smooth;
+    }
+
+    .mobile-quick-nav-track::-webkit-scrollbar {
+      display: none;
+    }
+
+    .quick-nav-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.38rem;
+      padding: 0.4rem 0.82rem;
+      border-radius: var(--radius-full);
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.3px;
+      color: var(--text-muted);
+      text-decoration: none;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border-color);
+      transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+      flex-shrink: 0;
+    }
+
+    .quick-nav-pill i {
+      font-size: 0.72rem;
+      opacity: 0.85;
+    }
+
+    .quick-nav-pill:active {
+      transform: scale(0.95);
+    }
+
+    .quick-nav-pill.active {
+      color: #111215;
+      background: var(--accent-gold);
+      border-color: var(--accent-gold);
+      box-shadow: 0 2px 10px rgba(229, 168, 82, 0.35);
+      font-weight: 700;
+    }
+
+    .quick-nav-pill.active i {
+      color: #111215;
+      opacity: 1;
+    }
+
     /* ==========================================================================
        HERO SECTION (2-Column Desktop, Clean Compact Mobile)
        ========================================================================== */
@@ -1279,6 +1346,7 @@
       }
       .section {
         padding: 3.25rem 0;
+        scroll-margin-top: 6.8rem;
       }
       .section-header {
         margin-bottom: 1.75rem;
@@ -1289,7 +1357,7 @@
       
       /* Topbar Clean Layout on Mobile */
       .navbar-container {
-        height: 3.8rem;
+        height: 3.2rem;
       }
       .brand-dot-logo {
         font-size: 0.86rem;
@@ -1298,35 +1366,19 @@
         display: none; /* Keep topbar clean on small screens */
       }
       .mobile-nav-toggle {
-        display: flex;
+        display: none; /* Replaced by always-visible horizontal quick-nav strip */
       }
-
-      /* Mobile Drawer Menu */
+      .mobile-quick-nav {
+        display: block; /* Show horizontal strip right below brand header */
+      }
       .nav-links-center {
-        position: fixed;
-        top: 3.8rem;
-        left: -100%;
-        width: 100%;
-        height: calc(100vh - 3.8rem);
-        background: #111215;
-        flex-direction: column;
-        padding: 2rem 1.5rem;
-        gap: 1.5rem;
-        transition: left 0.3s ease;
-        border-top: 1px solid var(--border-color);
-      }
-      .nav-links-center.open {
-        left: 0;
-      }
-      .nav-tab-link {
-        font-size: 0.9rem;
-        width: 100%;
-        padding: 0.5rem 0;
+        display: none;
       }
 
       /* Hero on Mobile */
       .hero-section {
-        padding: 1.5rem 0 2.5rem;
+        padding: 1.25rem 0 2.25rem;
+        scroll-margin-top: 6.8rem;
       }
       .hero-left-column {
         max-width: 220px;
@@ -1453,6 +1505,19 @@
         <button class="mobile-nav-toggle" id="mobile-toggle" aria-label="Toggle Navigation Menu">
           <i class="fa-solid fa-bars"></i>
         </button>
+      </div>
+    </div>
+
+    <!-- Mobile Horizontal Sticky Sub-Nav (Swipeable Quick Nav Strip) -->
+    <div class="mobile-quick-nav" id="mobile-quick-nav">
+      <div class="mobile-quick-nav-track">
+        <a href="#hero" class="quick-nav-pill active" data-target="hero"><i class="fa-solid fa-house"></i> Profile</a>
+        <a href="#about" class="quick-nav-pill" data-target="about"><i class="fa-solid fa-graduation-cap"></i> Education</a>
+        <a href="#projects" class="quick-nav-pill" data-target="projects"><i class="fa-solid fa-code"></i> Projects</a>
+        <a href="#publications" class="quick-nav-pill" data-target="publications"><i class="fa-solid fa-book-bookmark"></i> Research</a>
+        <a href="#volunteering" class="quick-nav-pill" data-target="volunteering"><i class="fa-solid fa-hand-holding-heart"></i> Leadership</a>
+        <a href="#awards" class="quick-nav-pill" data-target="awards"><i class="fa-solid fa-trophy"></i> Achievements</a>
+        <a href="#contact" class="quick-nav-pill" data-target="contact"><i class="fa-solid fa-envelope"></i> Contact</a>
       </div>
     </div>
   </header>
