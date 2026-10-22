@@ -1,0 +1,222 @@
+%-------------------------------------------------------------------------------
+% Resume in LaTeX / Overleaf
+% Author : MD Rakib Hassan Dipu
+% Role   : IoT & Robotics Engineering | Embedded Systems & Edge AI Researcher
+% Website: https://rakibdipu.github.io
+% Template: Clean, Professional, ATS-Optimized Academic & Tech Resume
+% Compatible with: Overleaf (pdfLaTeX, XeLaTeX), TeX Live
+%-------------------------------------------------------------------------------
+
+\documentclass[letterpaper,10pt]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{geometry}
+\geometry{left=0.5in, right=0.5in, top=0.45in, bottom=0.45in}
+\usepackage{hyperref}
+\usepackage{enumitem}
+\usepackage{tabularx}
+\usepackage{xcolor}
+
+% Color definitions
+\definecolor{primary}{RGB}{15, 60, 110}     % Professional Deep Navy
+\definecolor{textdark}{RGB}{30, 30, 30}
+\definecolor{linkblue}{RGB}{11, 85, 155}
+
+\hypersetup{
+    colorlinks=true,
+    linkcolor=linkblue,
+    filecolor=linkblue,      
+    urlcolor=linkblue,
+    pdftitle={MD Rakib Hassan Dipu - Resume},
+    pdfauthor={MD Rakib Hassan Dipu}
+}
+
+% Page style setup
+\pagestyle{empty}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Custom section command with elegant horizontal line
+\newcommand{\resumeSection}[1]{%
+  \vspace{8pt}%
+  {\color{primary}\large\textbf{\MakeUppercase{#1}}}\par%
+  \vspace{-3pt}\color{primary}\hrule height 0.75pt\color{black}\par%
+  \vspace{4pt}%
+}
+
+% Custom itemize with tight spacing
+\newlist{resumeItemList}{itemize}{2}
+\setlist[resumeItemList,1]{label=\raisebox{0.25ex}{\tiny$\bullet$}, leftmargin=1.15em, itemsep=1.5pt, topsep=1.5pt, parsep=0pt, partopsep=0pt}
+\setlist[resumeItemList,2]{label=\raisebox{0.2ex}{\tiny$\circ$}, leftmargin=1.2em, itemsep=1pt, topsep=1pt, parsep=0pt, partopsep=0pt}
+
+% Formatting helpers
+\newcommand{\resumeHeading}[4]{%
+  \vspace{2pt}\noindent
+  \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+    \textbf{#1} & \textit{\small #2} \\
+    \textit{\small #3} & \textit{\small #4} \\
+  \end{tabular*}\vspace{-2pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{%
+  \vspace{3pt}\noindent
+  \textbf{#1} \hfill \textit{\small #2}\par\vspace{1pt}
+}
+
+\begin{document}
+
+%===============================================================================
+% PAGE 1
+%===============================================================================
+
+%---------- HEADER ----------
+\begin{center}
+    {\huge \textbf{\color{primary} MD RAKIB HASSAN DIPU}} \\[3pt]
+    \small
+    Gazipur, Bangladesh \quad$|$\quad
+    \href{mailto:rakibdipu007@gmail.com}{rakibdipu007@gmail.com} \quad$|$\quad
+    +880 1734-738311 \\[2pt]
+    \href{https://linkedin.com/in/rakibhassandipu}{linkedin.com/in/rakibhassandipu} \quad$|$\quad
+    \href{https://github.com/rakibdipu}{github.com/rakibdipu} \quad$|$\quad
+    \href{https://rakibdipu.github.io}{rakibdipu.github.io} \quad$|$\quad
+    \href{https://codeforces.com/profile/Hard_lolly}{codeforces.com/Hard\_lolly}
+\end{center}
+\vspace{-6pt}
+
+%---------- PROFESSIONAL SUMMARY ----------
+\resumeSection{Professional Summary}
+Undergraduate IoT and Robotics Engineering student (\textbf{Level 4, Term 1 / 4.1}) with a strong focus on Embedded Systems, Edge AI, and Machine Learning. Proven research track record with an \textbf{IEEE-indexed conference publication} on assistive IoT healthcare and an accepted paper on deterministic RTOS railway safety. Experienced in building end-to-end hardware-software platforms, on-chip signal processing (1024-pt FFT), and transformer pipelines. Seeking engineering and research roles to develop scalable, real-world intelligent systems.
+
+%---------- EDUCATION ----------
+\resumeSection{Education}
+
+\resumeHeading
+  {University of Frontier Technology, Bangladesh (UFTB)}{Kaliakair, Gazipur, Bangladesh}
+  {Bachelor of Science in IoT and Robotics Engineering -- \textbf{Level 4, Term 1 (Ongoing)}}{Expected Aug 2027}
+\begin{resumeItemList}
+    \item \textbf{Core Domains}: Embedded Systems, Real-Time Operating Systems (RTOS), Edge AI, Robotics Kinematics, Digital Signal Processing (DSP), Sensor Fusion, and Intelligent Automation.
+\end{resumeItemList}
+\vspace{2pt}
+
+\resumeHeading
+  {MC College, Sylhet}{Sylhet, Bangladesh}
+  {Higher Secondary Certificate (HSC) -- Science \quad \textbf{GPA: 5.00 / 5.00}}{Passed 2022}
+\vspace{2pt}
+
+\resumeHeading
+  {Sylhet Government Pilot High School}{Sylhet, Bangladesh}
+  {Secondary School Certificate (SSC) -- Science \quad \textbf{GPA: 5.00 / 5.00}}{Passed 2020}
+
+%---------- TECHNICAL SKILLS ----------
+\resumeSection{Technical Skills}
+\begin{resumeItemList}
+    \item \textbf{Programming Languages}: Python, C++, C, SQL, ROS, Shell Scripting, PHP
+    \item \textbf{Embedded Systems \& IoT}: ESP32, ESP32-S3, ESP32-CAM, FreeRTOS, FSM Control, Microcontrollers, Wi-Fi CSI Sensing, Sensor Protocols (I2C, SPI, UART), GSM (SIM800L), MQTT, Arduino
+    \item \textbf{AI, ML \& Data Science}: PyTorch, TensorFlow, Scikit-learn, Hugging Face Transformers (BART), Faster-Whisper (CTranslate2), OpenCV, Pandas, NumPy, Matplotlib, Signal Processing (1024-pt FFT)
+    \item \textbf{Hardware \& Circuit Design}: EasyEDA, Altium Designer (Schematic \& Multi-layer PCB), SolidWorks (3D CAD), AutoCAD
+    \item \textbf{Tools, Platforms \& OS}: Git, GitHub, Linux, VS Code, Jupyter Notebook, Flask, SQLite3, Cisco Packet Tracer
+\end{resumeItemList}
+
+%---------- FEATURED PROJECTS (Page 1) ----------
+\resumeSection{Featured Engineering Projects}
+
+\resumeProjectHeading
+  {\href{https://github.com/rakibdipu/Bridge-SHM-DigitalTwin-Structural-Health-Monitoring-}{Bridge Structural Health Monitoring (SHM) \& Digital Twin Platform}}{ESP32-S3, Edge FFT, Digital Twin, Python}
+\begin{resumeItemList}
+    \item Built an IoT structural health monitoring system using ESP32-S3 and 9-DOF MEMS sensors (MPU9250) to continuously capture micro-vibrations, acceleration shifts, and structural stresses.
+    \item Implemented on-chip 1024-point Fast Fourier Transform (FFT) on streaming acceleration data for real-time resonance anomaly detection and predictive micro-crack alerting before visible damage.
+    \item Developed a live 3D digital twin dashboard displaying real-time stress heatmaps and low-latency safety triggers.
+\end{resumeItemList}
+\vspace{2pt}
+
+\resumeProjectHeading
+  {\href{https://github.com/rakibdipu/YouTube-video-Summarizer-}{AI Video Summarizer \& Multimodal Pipeline}}{Faster-Whisper, BART Transformer, PyTorch, Flask}
+\begin{resumeItemList}
+    \item Developed an end-to-end multimodal transcription and abstractive summarization web application for YouTube URLs and video files.
+    \item Accelerated speech-to-text inference 4--5$\times$ using Faster-Whisper with CTranslate2 int8 quantization and multi-threaded CPU/GPU execution.
+    \item Integrated Hugging Face BART (\texttt{facebook/bart-large-cnn}) with semantic token chunking, clickable timestamp navigation [mm:ss], and MD5-based media caching.
+\end{resumeItemList}
+\vspace{2pt}
+
+\resumeProjectHeading
+  {\href{https://github.com/rakibdipu/Travel-Management-system}{TravelBD -- Intelligent Dijkstra Highway Routing \& Booking Platform}}{C++ OOP 2.0, Graph Theory, SQLite3}
+\begin{resumeItemList}
+    \item Implemented highway shortest-path routing across 21 Bangladesh districts using Dijkstra's algorithm with dynamic waypoint reconstruction and fare calculation.
+    \item Architected a modular C++ OOP 2.0 engine leveraging Strategy Pattern and runtime polymorphism for multi-channel digital payments (bKash, Nagad, Cards) and interactive SVG route mapping.
+\end{resumeItemList}
+
+\newpage
+%===============================================================================
+% PAGE 2
+%===============================================================================
+
+%---------- PUBLICATIONS & RESEARCH ----------
+\resumeSection{Publications \& Research}
+\begin{resumeItemList}
+    \item \textbf{MD Rakib Hassan Dipu}, et al., ``\textbf{Lightweight IoT-Driven Panic Attack Detection and Caregiver Alert System for Autism Spectrum Disorder},'' \textit{2025 IEEE 4th International Conference on Robotics, Automation, Artificial Intelligence, and Internet-of-Things (RAAICON)}, MIST, Dhaka, Bangladesh. Published \& indexed on \href{https://ieeexplore.ieee.org/document/11502258}{IEEE Xplore}.
+    \item \textbf{MD Rakib Hassan Dipu}, Saurav Chandra Das, ``\textbf{RTOS-Based Intelligent Railway Level Crossing System Using ESP32-S3},'' \textit{International Conference on Electrical, Computer and Communication Technology (ECCT 2026)}. Accepted for publication in \textbf{Taylor \& Francis Books} and selected for oral presentation.
+    \item \textbf{MD Rakib Hassan Dipu}, et al., ``\textbf{Design and Implementation of a Hybrid IoT-Based Emergency SOS Alert System Using GSM and MQTT Communication},'' Submitted for peer-reviewed journal publication (2026).
+\end{resumeItemList}
+
+%---------- ADDITIONAL PROJECTS ----------
+\resumeSection{Additional Research \& Embedded Projects}
+
+\resumeProjectHeading
+  {IoT-Driven Assistive Panic Attack Detection System for Autism (ASD)}{ESP32-CAM, Machine Learning, GSM/MQTT}
+\begin{resumeItemList}
+    \item Designed non-intrusive physiological sensor fusion (HRV, Galvanic Skin Response) and edge camera monitoring to detect early panic attack patterns in individuals with ASD.
+    \item Engineered dual-channel alert dispatch (GSM SMS and MQTT broker) notifying caregivers within seconds while triggering soothing ambient cues (adaptive lighting and calming acoustics).
+\end{resumeItemList}
+\vspace{2pt}
+
+\resumeProjectHeading
+  {RTOS-Based Intelligent Railway Level Crossing Safety Platform}{ESP32-S3, FreeRTOS, FSM Control}
+\begin{resumeItemList}
+    \item Engineered a deterministic safety platform decoupling sensor acquisition, obstacle verification, gate motor actuation, and signaling into dedicated prioritized FreeRTOS tasks.
+    \item Implemented a Finite State Machine (FSM) eliminating race conditions and ensuring zero-latency fail-safe defaults under noisy operational environments.
+\end{resumeItemList}
+\vspace{2pt}
+
+\resumeProjectHeading
+  {SmartSpiro -- AI \& IoT-Assisted Intelligent Spirometry System}{IoT Sensors, Machine Learning, Telehealth}
+\begin{resumeItemList}
+    \item Developed a low-cost spirometry screening device integrating pressure sensors and lightweight ML classifiers for early respiratory risk screening and remote patient monitoring.
+    \item Selected as an \textbf{ImpactX 2026 Finalist} for accessible digital healthcare innovation.
+\end{resumeItemList}
+
+%---------- AWARDS & ACHIEVEMENTS ----------
+\resumeSection{Honors \& Awards}
+\begin{resumeItemList}
+    \item \textbf{Finalist -- ImpactX 2026}: Recognized for \textit{SmartSpiro}, an AI- and IoT-enabled intelligent spirometry device for early respiratory risk screening.
+    \item \textbf{1st Runner-Up -- Hult Prize Campus Competition 2025}: Awarded for sustainable, tech-driven social enterprise venture addressing UN Sustainable Development Goals (SDGs).
+    \item \textbf{Google Cloud Computing Scholarship Recipient}: Awarded for demonstrating technical merit in cloud architectures.
+    \item \textbf{21st Century Employability Skilling Program (Intermediate)}: Certified by Wadhwani Foundation in agile execution and professional problem-solving (2025).
+    \item \textbf{PCB Designing Workshop \& Contest}: IEEE RAS IUT Student Branch certification in schematic design and DRC verification in EasyEDA \& Altium Designer (2025).
+\end{resumeItemList}
+
+%---------- LEADERSHIP & COMMUNITY ENGAGEMENT ----------
+\resumeSection{Leadership \& Community Engagement}
+\begin{resumeItemList}
+    \item \textbf{Joint General Secretary} -- \textit{National Children's Task Force (NCTF)} (Jan 2021 -- Dec 2022)
+    \begin{resumeItemList}
+        \item Directed child rights monitoring operations across Bangladesh; mobilized a nationwide network of 40,000+ youth members in 64 districts.
+        \item Spearheaded national advocacy campaigns and represented youth in high-level policy dialogues with government ministries and Save the Children.
+    \end{resumeItemList}
+    \item \textbf{President / Organizing Secretary} -- \textit{BADHAN (Voluntary Blood Donors' Organization), UFTB Unit} (Feb 2026 -- Present)
+    \begin{resumeItemList}
+        \item Directing voluntary blood donor campaigns, blood grouping camps, and 24/7 emergency patient blood supply logistics across the university unit.
+    \end{resumeItemList}
+    \item \textbf{Deputy Organizing Secretary \& Techathon Coordinator} -- \textit{UFTB Robotics Club} (Dec 2025 -- Present)
+    \begin{resumeItemList}
+        \item Coordinated the flagship national robotics festival \textit{ROBOFUSION 1.0} (BDT 150K+ prize pool across LFR, Robo Soccer, and Techathon).
+    \end{resumeItemList}
+    \item \textbf{Former Senior Patrol Leader} -- \textit{Sylhet Government Pilot High School Scout Team}
+    \begin{resumeItemList}
+        \item Led scout patrols in drills, community relief drives, camping expeditions, and emergency preparedness training.
+    \end{resumeItemList}
+\end{resumeItemList}
+
+\end{document}

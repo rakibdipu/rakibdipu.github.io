@@ -61,7 +61,7 @@ const portfolioData = {
     {
       institution: "University of Frontier Technology, Bangladesh (UFTB)",
       degree: "B.Sc. in IoT and Robotics Engineering",
-      period: "Level 3, Term 2 (Ongoing)",
+      period: "Level 4, Term 1 (Ongoing)",
       location: "Kaliakair, Gazipur, Bangladesh",
       description: "Focusing on embedded systems, robotics kinematic modeling, Edge AI, digital signal processing (DSP), RTOS, and intelligent sensor networks.",
       current: true
