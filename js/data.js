@@ -482,6 +482,25 @@ const portfolioData = {
         "Kanban-style personal application pipeline tracker",
         "Deadline alerts and eligibility matching"
       ]
+    },
+    {
+      id: "ml-engineering-skills",
+      title: "ML Engineering Skills & Agent Extensions",
+      subtitle: "Production AI Agent Skills for TimesFM, Tabular SCARF & Airflow AI",
+      category: "ai",
+      tags: ["TimesFM", "PyTorch SCARF", "Airflow AI", "XGBoost", "MLOps", "Agent Skills"],
+      featured: true,
+      github: "https://github.com/rakibdipu/ml-engineering-skills",
+      demo: "",
+      imageGradient: "from-indigo-600 via-blue-700 to-cyan-800",
+      icon: "brain",
+      summary: "Curated, production-hardened AI Agent skills, runbooks, and runnable reference pipelines for Google TimesFM forecasting, SCARF tabular contrastive learning, and Apache Airflow AI orchestration.",
+      fullDescription: `A production-ready suite of AI Agent skills and reference pipelines bridging state-of-the-art ML research into practical engineering workflows.\n      \n      Key Enhancements & Modules:\n      • Google TimesFM Forecasting: Dynamic Hugging Face checkpoint loading, multi-series DataFrame forecasting with quantile intervals, covariate integration, and BigQuery ML (AI.FORECAST) workflows.\n      • Tabular SCARF (Contrastive Learning): Fixed package namespaces, mixed numerical-categorical preprocessing (StandardScaler + OrdinalEncoder), and downstream transfer learning pipelines feeding frozen encoder embeddings into XGBoost.\n      • Apache Airflow AI Orchestration: Migrated deprecated airflow-ai-sdk patterns to the official apache-airflow-providers-common-ai standard with deterministic semantic branching (@task.llm_branch), parallel RAG embedding ingestion (@task.embed), and production guardrails.`,
+      highlights: [
+        "Zero-shot & fine-tuned forecasting with Google TimesFM",
+        "Self-supervised tabular contrastive learning (SCARF) + XGBoost pipeline",
+        "Official Apache Airflow common-ai TaskFlow decorators & RAG DAGs"
+      ]
     }
   ],
 

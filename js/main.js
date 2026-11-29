@@ -156,7 +156,10 @@ function renderProjects() {
     'message-square': 'fa-comments',
     wind: 'fa-wind',
     bot: 'fa-robot',
-    'shield-alert': 'fa-shield-halved'
+    'shield-alert': 'fa-shield-halved',
+    sparkles: 'fa-wand-magic-sparkles',
+    'graduation-cap': 'fa-graduation-cap',
+    brain: 'fa-brain'
   };
 
   container.innerHTML = filtered.map(p => `
