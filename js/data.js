@@ -49,7 +49,7 @@ const portfolioData = {
   // ---------------------------------------------------------------------------
   stats: [
     { label: "Completed Projects", value: "18+", icon: "code" },
-    { label: "Research Publications", value: "3", icon: "book-open" },
+    { label: "Research Publications", value: "4", icon: "book-open" },
     { label: "NCTF Youth Members Led", value: "40K+", icon: "users" },
     { label: "Academic GPA (HSC & SSC)", value: "5.00", icon: "award" }
   ],
@@ -526,6 +526,26 @@ const portfolioData = {
   url = {https://ieeexplore.ieee.org/document/11502258},
   address = {Dhaka, Bangladesh},
   publisher = {IEEE}
+}`
+    },
+    {
+      title: "IoT and AI-Based Air Quality Monitoring, Prediction, and Localized Purification Systems in Developing Countries: A Review (2018–2026)",
+      conference: "Journal of Computer Science and Technological Enquiry (JCSTE), Volume 2, Issue 2",
+      venue: "Noesis Publishing (JCSTE)",
+      date: "2026",
+      authors: "MD Rakib Hassan Dipu, Aar Raisatunnesa Hridika (Supervisor: Md. Ashiqussalehin)",
+      status: "Published Review Paper",
+      publisher: "JCSTE",
+      url: "https://journals.noesispub.com/index.php/jcste/article/view/172",
+      abstract: "A comprehensive review examining IoT sensor networks, AI/ML-driven AQI forecasting, and localized air purification systems tailored for developing countries (2018–2026). Synthesizes low-cost hardware nodes, predictive analytics, calibration strategies, and automated micro-level filtration frameworks.",
+      bibtex: `@article{dipu2026jcste_aqi,
+  author  = {Dipu, MD Rakib Hassan and Hridika, Aar Raisatunnesa},
+  title   = {IoT and AI-Based Air Quality Monitoring, Prediction, and Localized Purification Systems in Developing Countries: A Review (2018--2026)},
+  journal = {Journal of Computer Science and Technological Enquiry (JCSTE)},
+  volume  = {2},
+  number  = {2},
+  year    = {2026},
+  url     = {https://journals.noesispub.com/index.php/jcste/article/view/172}
 }`
     },
     {
